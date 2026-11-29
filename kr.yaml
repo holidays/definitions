@@ -306,9 +306,9 @@ tests:
       regions: ["kr"]
     expect:
       holiday: false
-  # 광복절 substitutes start in 2021, so Saturday 2020-08-15 gives none
+  # 개천절 substitutes start in 2021, so Saturday 2020-10-03 gives none
   - given:
-      date: '2020-08-17'
+      date: '2020-10-05'
       regions: ["kr"]
     expect:
       holiday: false
