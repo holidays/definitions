@@ -8,7 +8,8 @@
 #   Presiden Nomor 24 Tahun 2013), Pancasila Day (from 2017, Keputusan Presiden
 #   Nomor 24 Tahun 2016), Independence Day and Christmas.
 # * Good Friday and Ascension Day follow Easter. Keputusan Presiden Nomor 8
-#   Tahun 2024 renamed them from "Isa Almasih" to "Yesus Kristus" and made
+#   Tahun 2024 renamed them from "Isa Almasih" to "Yesus Kristus", renamed
+#   Christmas from "Hari Raya Natal" to "Kelahiran Yesus Kristus", and made
 #   Easter Sunday a national holiday from 2024.
 # * Chinese New Year (Tahun Baru Imlek, a national holiday since 2003 under
 #   Keputusan Presiden Nomor 19 Tahun 2002), the Islamic holidays, Nyepi
@@ -17,6 +18,8 @@
 #   rather than an arithmetic rule. They are listed per year and currently
 #   cover 2024 through 2027; add new years as each SKB is published.
 #   27 Rajab (Isra Mikraj) falls twice in 2027.
+#   Years before 2024 are incomplete: they only have the fixed-date and
+#   Easter-based holidays, not the per-year ones.
 # * 2024 also had two one-off national holidays for the general election
 #   (Keputusan Presiden Nomor 10 Tahun 2024) and the regional elections
 #   (Keputusan Presiden Nomor 33 Tahun 2024).
@@ -287,6 +290,13 @@ months:
   - name: Hari Raya Natal
     regions: [id]
     mday: 25
+    year_ranges:
+      until: 2023
+  - name: Kelahiran Yesus Kristus
+    regions: [id]
+    mday: 25
+    year_ranges:
+      from: 2024
   - name: Isra Mikraj Nabi Muhammad
     regions: [id]
     mday: 26
@@ -325,10 +335,15 @@ tests:
     expect:
       name: "Hari Kemerdekaan Republik Indonesia"
   - given:
-      date: ['2024-12-25', '2027-12-25']
+      date: '2023-12-25'
       regions: ["id"]
     expect:
       name: "Hari Raya Natal"
+  - given:
+      date: ['2024-12-25', '2025-12-25', '2026-12-25', '2027-12-25']
+      regions: ["id"]
+    expect:
+      name: "Kelahiran Yesus Kristus"
   - given:
       date: '2023-04-07'
       regions: ["id"]
