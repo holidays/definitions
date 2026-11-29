@@ -21,10 +21,12 @@
 # - 석가탄신일, 크리스마스, from 2023: Saturday, Sunday or overlap
 # - 노동절, 제헌절, from 2026: Saturday, Sunday or overlap
 # - 신정 and 현충일 never get a substitute
+# Only formal kr holidays count for overlap and for skipping days, so the
+# informal 제헌절 (until 2025) does not.
 # The rule table lives in each consuming library's kr_substitute_holiday method,
 # which returns the Nth substitute of the year (N = mday below) or nothing.
 # Sources:
-# - https://ko.wikipedia.org/wiki/대체휴일제도
+# - https://ko.wikipedia.org/wiki/%EB%8C%80%EC%B2%B4%ED%9C%B4%EC%9D%BC%EC%A0%9C%EB%8F%84
 # - python-holidays South Korea module (cross-check for 2014-2050):
 #   https://github.com/vacanza/holidays/blob/dev/holidays/countries/south_korea.py
 ---
@@ -315,6 +317,5 @@ tests:
   - given:
       date: '2017-10-04'
       regions: ["kr"]
-      options: ["informal"]
     expect:
       name: "추석"
