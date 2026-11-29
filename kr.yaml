@@ -8,10 +8,72 @@
 #
 # For Korean/English translations of each holiday:
 # - https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98_%EA%B3%B5%ED%9C%B4%EC%9D%BC
+#
+# Substitute holidays (대체공휴일):
+# A substitute is the first day after the trigger date that is not a Saturday,
+# Sunday, holiday or earlier substitute. One substitute per trigger date, even
+# when two holidays share it (2025-05-05 gives only 2025-05-06).
+# - 설날 and 추석 (all three days each), from 2014: trigger on a Sunday or when
+#   the day overlaps another holiday
+# - 어린이날, from 2014: trigger on a Saturday, Sunday or overlap
+# - 광복절, 개천절, 한글날, from 2021: Saturday, Sunday or overlap
+# - 3·1절, from 2022: Saturday, Sunday or overlap
+# - 석가탄신일, 크리스마스, from 2023: Saturday, Sunday or overlap
+# - 노동절, 제헌절, from 2026: Saturday, Sunday or overlap
+# - 신정 and 현충일 never get a substitute
+# Only formal kr holidays count for overlap and for skipping days, so the
+# informal 제헌절 (until 2025) does not.
+# The rule table lives in each consuming library's kr_substitute_holiday method,
+# which returns the Nth substitute of the year (N = mday below) or nothing.
+# Sources:
+# - https://ko.wikipedia.org/wiki/%EB%8C%80%EC%B2%B4%ED%9C%B4%EC%9D%BC%EC%A0%9C%EB%8F%84
+# - python-holidays South Korea module (cross-check for 2014-2050):
+#   https://github.com/vacanza/holidays/blob/dev/holidays/countries/south_korea.py
 ---
 region_names:
   kr: "South Korea"
 months:
+  0:
+  - name: 대체공휴일
+    regions: [kr]
+    function: kr_substitute_holiday(year, day, region)
+    mday: 1
+  - name: 대체공휴일
+    regions: [kr]
+    function: kr_substitute_holiday(year, day, region)
+    mday: 2
+  - name: 대체공휴일
+    regions: [kr]
+    function: kr_substitute_holiday(year, day, region)
+    mday: 3
+  - name: 대체공휴일
+    regions: [kr]
+    function: kr_substitute_holiday(year, day, region)
+    mday: 4
+  - name: 대체공휴일
+    regions: [kr]
+    function: kr_substitute_holiday(year, day, region)
+    mday: 5
+  - name: 대체공휴일
+    regions: [kr]
+    function: kr_substitute_holiday(year, day, region)
+    mday: 6
+  - name: 대체공휴일
+    regions: [kr]
+    function: kr_substitute_holiday(year, day, region)
+    mday: 7
+  - name: 대체공휴일
+    regions: [kr]
+    function: kr_substitute_holiday(year, day, region)
+    mday: 8
+  - name: 대체공휴일
+    regions: [kr]
+    function: kr_substitute_holiday(year, day, region)
+    mday: 9
+  - name: 대체공휴일
+    regions: [kr]
+    function: kr_substitute_holiday(year, day, region)
+    mday: 10
   1:
   - name: 설날 연휴
     regions: [kr]
@@ -251,12 +313,38 @@ tests:
       options: ["informal"]
     expect:
       name: "설날 연휴"
-
-# These are commented out until I can have a discussion and better understand these holidays.
-# Please see [issue 69](https://github.com/holidays/definitions/issues/69) (nice) for more information.
-#  - given:
-#      date: '2017-10-04'
-#      regions: ["kr"]
-#      options: ["informal"]
-#    expect:
-#      name: "추석"
+  - given:
+      date: ['2017-01-30', '2017-10-06', '2021-08-16', '2021-10-04', '2021-10-11', '2023-05-29', '2025-10-08', '2027-05-03', '2027-07-19', '2036-10-06', '2036-10-07']
+      regions: ["kr"]
+    expect:
+      name: "대체공휴일"
+  # 어린이날 and 석가탄신일 both fall on 2025-05-05: one trigger, so only one
+  # substitute on 2025-05-06 (the test format cannot assert the count)
+  - given:
+      date: '2025-05-06'
+      regions: ["kr"]
+    expect:
+      name: "대체공휴일"
+  # Saturday 설날 (2021-02-13) and 추석 (2019-09-14) days get no substitute
+  - given:
+      date: ['2021-02-15', '2019-09-16']
+      regions: ["kr"]
+    expect:
+      holiday: false
+  # 어린이날 2014-05-05 is a Monday, so no substitute (2014-05-06 is 석가탄신일)
+  - given:
+      date: '2014-05-07'
+      regions: ["kr"]
+    expect:
+      holiday: false
+  # 개천절 substitutes start in 2021, so Saturday 2020-10-03 gives none
+  - given:
+      date: '2020-10-05'
+      regions: ["kr"]
+    expect:
+      holiday: false
+  - given:
+      date: '2017-10-04'
+      regions: ["kr"]
+    expect:
+      name: "추석"
