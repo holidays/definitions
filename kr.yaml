@@ -32,10 +32,21 @@ months:
     regions: [kr]
     mday: 1
   4:
+  # Renamed from 석가탄신일 to 부처님오신날 by the amendment in force 2017-10-17,
+  # after that year's holiday
+  # https://ko.wikisource.org/wiki/관공서의_공휴일에_관한_규정_(제28394호)
   - name: 석가탄신일
     regions: [kr]
     function: lunar_to_solar(year, month, day, region)
     mday: 8
+    year_ranges:
+      until: 2017
+  - name: 부처님오신날
+    regions: [kr]
+    function: lunar_to_solar(year, month, day, region)
+    mday: 8
+    year_ranges:
+      from: 2018
   5:
   # Labour Day became a public holiday from 2026 (promulgated 2026-04-09, in force 2026-05-01)
   # https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=19193
@@ -52,14 +63,22 @@ months:
     regions: [kr]
     mday: 6
   7:
-  # Constitution Day is a public holiday again from 2026 (promulgated 2026-02-10)
+  # Constitution Day was a public holiday until 2007 and a working day from 2008 to 2025.
+  # It is a public holiday again from 2026 (promulgated 2026-02-10)
   # https://www.mpm.go.kr/mpm/comm/newsPress/newsPressRelease/?cntId=4250&mode=view
+  - name: 제헌절
+    regions: [kr]
+    mday: 17
+    year_ranges:
+      until: 2007
   - name: 제헌절
     regions: [kr]
     mday: 17
     type: informal
     year_ranges:
-      until: 2025
+      between:
+        start: 2008
+        end: 2025
   - name: 제헌절
     regions: [kr]
     mday: 17
@@ -112,6 +131,11 @@ tests:
     expect:
       name: "석가탄신일"
   - given:
+      date: '2024-05-15'
+      regions: ["kr"]
+    expect:
+      name: "부처님오신날"
+  - given:
       date: '2016-09-15'
       regions: ["kr"]
       options: ["informal"]
@@ -147,10 +171,15 @@ tests:
     expect:
       name: "제헌절"
   - given:
-      date: '2025-07-17'
+      date: ['2008-07-17', '2025-07-17']
       regions: ["kr"]
     expect:
       holiday: false
+  - given:
+      date: ['1990-07-17', '2007-07-17']
+      regions: ["kr"]
+    expect:
+      name: "제헌절"
   - given:
       date: ['2026-05-01', '2027-05-01']
       regions: ["kr"]
