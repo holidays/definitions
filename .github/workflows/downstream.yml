@@ -1,9 +1,9 @@
 name: Downstream Integration Tests
 on:
   push:
-    branches: ["master"]
+    branches: ["master", "main"]
   pull_request:
-    branches: ["master"]
+    branches: ["master", "main"]
   schedule:
     - cron: "0 6 * * *"
   workflow_dispatch:
