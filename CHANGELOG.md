@@ -2,6 +2,7 @@
 
 ## 9.3.1
 
+* Add `kr` substitute holidays (대체공휴일) via a new `kr_substitute_holiday` function. [definitions issue-69](https://github.com/holidays/definitions/issues/69)
 * Validate month definition fields: `mday`, `wday`, `week` and `function_modifier` must be integers in range, `type` must be a known type, region codes must be lowercase letters, digits and underscores, and names must not contain `#{`, backticks or control characters. No definition data changes. [definitions issue-407](https://github.com/holidays/definitions/issues/407)
 
 ## 9.3.0
