@@ -1,9 +1,9 @@
 name: Release
 on:
   push:
-    branches: ["master", "main"]
+    branches: ["main"]
   pull_request:
-    branches: ["master", "main"]
+    branches: ["main"]
 jobs:
   validate:
     name: Validate version and CHANGELOG
@@ -25,7 +25,7 @@ jobs:
   release:
     name: Create GitHub release
     needs: validate
-    if: github.event_name == 'push' && (github.ref == 'refs/heads/master' || github.ref == 'refs/heads/main')
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     permissions:
       contents: write

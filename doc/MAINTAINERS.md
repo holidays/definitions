@@ -30,7 +30,7 @@ When new PRs are submitted you can navigate the following steps:
 
 ### Releasing a new version
 
-Releases are created automatically by CI when a PR is merged to `master`, provided the following conditions are met:
+Releases are created automatically by CI when a PR is merged to `main`, provided the following conditions are met:
 
 * `VERSION.txt` contains a version string higher than the most recent GitHub release tag
 * `CHANGELOG.md` has a matching `## X.Y.Z` section for the version in `VERSION.txt`
@@ -43,7 +43,7 @@ To prepare a release:
    * **PATCH** bump for backwards-compatible fixes and minor updates to existing definitions
    * **MINOR** bump for new regions or other backwards-compatible additions
    * **MAJOR** bump for ANY breaking change: anything that requires downstream consumers to change their code or expectations (e.g. renaming or removing a region code, dropping support for an old downstream runtime). We are strict: if in any doubt, bump MAJOR.
-2. Add a matching `## X.Y.Z` section to the top of [CHANGELOG.md](https://github.com/holidays/definitions/blob/master/CHANGELOG.md) with a summary of the changes included in this release. Use past entries as a guide.
-3. Open a PR with both files updated. Once the PR is merged to `master`, CI will automatically create the GitHub release and tag using the CHANGELOG entry as the release description.
+2. Add a matching `## X.Y.Z` section to the top of [CHANGELOG.md](https://github.com/holidays/definitions/blob/main/CHANGELOG.md) with a summary of the changes included in this release. Use past entries as a guide.
+3. Open a PR with both files updated. Once the PR is merged to `main`, CI will automatically create the GitHub release and tag using the CHANGELOG entry as the release description.
 
 You do not need to manually create tags or releases in GitHub.
