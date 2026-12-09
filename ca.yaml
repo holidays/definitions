@@ -433,15 +433,18 @@ months:
     observed: to_tuesday_if_sunday_or_monday_if_saturday(date)
     year_ranges:
       from: 2007
-  # Weekend observance differs by region; see the note at the top of the file
+  # Weekend observance differs by region; see the note at the top of the file. The ca entry carries the rule of
+  # New Brunswick, Newfoundland and Labrador, Nova Scotia, Saskatchewan and Yukon: a Sunday Christmas Day moves to the
+  # Monday and a Saturday one stays
+  - name: Christmas Day
+    regions: [ca]
+    excluded_regions: [ca_ab, ca_bc, ca_mb, ca_nt, ca_nu, ca_on, ca_pe, ca_qc]
+    mday: 25
+    observed: to_monday_if_sunday(date)
   - name: Christmas Day
     regions: [ca_nt, ca_nu]
     mday: 25
     observed: to_monday_if_weekend(date)
-  - name: Christmas Day
-    regions: [ca_nb, ca_nl, ca_ns, ca_sk, ca_yt]
-    mday: 25
-    observed: to_monday_if_sunday(date)
   # Manitoba's Interpretation Act s. 23(2) observes a Sunday Christmas Day on December 27 and leaves a Saturday one on
   # its date. No function gives that alone, so this one also moves a Saturday Christmas Day to the Monday, December
   # 27, which is a holiday that year anyway as the day after a Sunday Boxing Day
@@ -1586,6 +1589,17 @@ tests:
       options: ["observed"]
     expect:
       holiday: false
+  - given:
+      date: ['2010-12-25', '2022-12-25']
+      regions: ["ca"]
+    expect:
+      name: "Christmas Day"
+  - given:
+      date: ['2021-12-25', '2022-12-26']
+      regions: ["ca"]
+      options: ["observed"]
+    expect:
+      name: "Christmas Day"
   - given:
       date: '2022-12-25'
       regions: ["ca"]
