@@ -45,9 +45,38 @@ months:
     regions: [nl]
     mday: 4
     type: informal
+  # Bevrijdingsdag became an annual holiday in the Algemene termijnenwet on
+  # January 5, 1982, but Dutch law gives no right to a day off on any holiday:
+  # that comes from collective labour agreements (cao's), and most give May 5
+  # off only in years ending in 0 or 5. So it is a regular holiday in those years
+  # and informal in the others. The lists are complementary so that the :informal
+  # option never returns it twice. Sources:
+  # https://www.cnv.nl/actueel/nieuws/nieuwsdetail/is-5-mei-een-vrije-dag/
+  # https://www.awvn.nl/vakantie/nieuws/bevrijdingsdag-een-vrije-dag/
   - name: Bevrijdingsdag
     regions: [nl]
     mday: 5
+    year_ranges:
+      until: 1981
+  - name: Bevrijdingsdag
+    regions: [nl]
+    mday: 5
+    year_ranges:
+      limited: [1985, 1990, 1995, 2000, 2005, 2010, 2015, 2020, 2025, 2030, 2035, 2040,
+                2045, 2050, 2055, 2060, 2065, 2070, 2075, 2080, 2085, 2090, 2095, 2100]
+  - name: Bevrijdingsdag
+    regions: [nl]
+    mday: 5
+    type: informal
+    year_ranges:
+      limited: [1982, 1983, 1984, 1986, 1987, 1988, 1989, 1991, 1992, 1993, 1994, 1996,
+                1997, 1998, 1999, 2001, 2002, 2003, 2004, 2006, 2007, 2008, 2009, 2011,
+                2012, 2013, 2014, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2026,
+                2027, 2028, 2029, 2031, 2032, 2033, 2034, 2036, 2037, 2038, 2039, 2041,
+                2042, 2043, 2044, 2046, 2047, 2048, 2049, 2051, 2052, 2053, 2054, 2056,
+                2057, 2058, 2059, 2061, 2062, 2063, 2064, 2066, 2067, 2068, 2069, 2071,
+                2072, 2073, 2074, 2076, 2077, 2078, 2079, 2081, 2082, 2083, 2084, 2086,
+                2087, 2088, 2089, 2091, 2092, 2093, 2094, 2096, 2097, 2098, 2099]
   12:
   - name: Sinterklaas
     regions: [nl]
@@ -127,3 +156,19 @@ tests:
       options: ["informal"]
     expect:
       name: "Tweede Kerstdag"
+  - given:
+      date: ['2020-05-05', '2025-05-05', '2030-05-05']
+      regions: ["nl"]
+    expect:
+      name: "Bevrijdingsdag"
+  - given:
+      date: ['2024-05-05', '2026-05-05']
+      regions: ["nl"]
+    expect:
+      holiday: false
+  - given:
+      date: ['2024-05-05', '2026-05-05']
+      regions: ["nl"]
+      options: ["informal"]
+    expect:
+      name: "Bevrijdingsdag"
