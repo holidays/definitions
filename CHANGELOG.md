@@ -1,5 +1,9 @@
 # Holiday definitions
 
+## 10.0.0
+
+* Breaking: Belgium, Bulgaria, Malta and Serbia each get one region code instead of one per language. The language regions had identical dates and only translated the names, so each country now uses its majority language: `be` (Dutch, replaces `be_nl` and `be_fr`), `bg` (Bulgarian, replaces `bg_bg` and `bg_en`), `mt` (Maltese, replaces `mt_mt` and `mt_en`) and `rs` (Cyrillic, replaces `rs_cyrl` and `rs_la`). The removed codes are no longer valid regions. Holiday dates are unchanged. To keep names in another language, copy the old definition file and load it as a custom definition. [definitions issue-193](https://github.com/holidays/definitions/issues/193), [holidays issue-381](https://github.com/holidays/holidays/issues/381)
+
 ## 9.4.0
 
 * Add `id` Indonesia national holidays; the per-year ones (Islamic holidays, Chinese New Year, Nyepi, Vesak) are listed for 2024-2027. [definitions pull-413](https://github.com/holidays/definitions/pull/413) (thanks to https://github.com/FSA-G)

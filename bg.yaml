@@ -1,189 +1,140 @@
-# Bulgaria holiday definitions for the Ruby Holiday gem.
+# Bulgaria holiday definitions for the Ruby Holiday gem. In Bulgarian.
 #
 # Updated: 2015-04-01.
 # Source:  http://en.wikipedia.org/wiki/Public_holidays_in_Bulgaria
 ---
 region_names:
-  bg_bg: "Bulgaria (Bulgarian)"
-  bg_en: "Bulgaria (English)"
+  bg: "Bulgaria"
 months:
   0:
-  - name: Good Friday
-    regions: [bg_en]
-    function: orthodox_easter(year)
-    function_modifier: -2
   - name: Разпети петък
-    regions: [bg_bg]
+    regions: [bg]
     function: orthodox_easter(year)
     function_modifier: -2
-  - name: Holy Saturday
-    regions: [bg_en]
-    function: orthodox_easter(year)
-    function_modifier: -1
   - name: Велика събота
-    regions: [bg_bg]
+    regions: [bg]
     function: orthodox_easter(year)
     function_modifier: -1
-  - name: Easter Sunday
-    regions: [bg_en]
-    function: orthodox_easter(year)
   - name: Възкресение Христово. Великден
-    regions: [bg_bg]
+    regions: [bg]
     function: orthodox_easter(year)
-  - name: Easter Monday
-    regions: [bg_en]
-    function: orthodox_easter(year)
-    function_modifier: 1
   - name: Великденски понеделник
-    regions: [bg_bg]
+    regions: [bg]
     function: orthodox_easter(year)
     function_modifier: 1
   1:
-  - name: New Year's Day
-    regions: [bg_en]
-    mday: 1
   - name: Нова година
-    regions: [bg_bg]
+    regions: [bg]
     mday: 1
   3:
-  - name: Liberation Day
-    regions: [bg_en]
-    mday: 3
   - name: Освобожението на България
-    regions: [bg_bg]
+    regions: [bg]
     mday: 3
   5:
-  - name: Labour Day
-    regions: [bg_en]
-    mday: 1
   - name: Ден на труда
-    regions: [bg_bg]
+    regions: [bg]
     mday: 1
-  - name: St. George's Day
-    regions: [bg_en]
-    mday: 6
   - name: Гергьовден. Ден на храбростта
-    regions: [bg_bg]
+    regions: [bg]
     mday: 6
-  - name: Slavic Literacy Day
-    regions: [bg_en]
-    mday: 24
   - name: Ден на славянската писменост
-    regions: [bg_bg]
+    regions: [bg]
     mday: 24
   9:
-  - name: Unification Day
-    regions: [bg_en]
-    mday: 6
   - name: Ден на Съединението
-    regions: [bg_bg]
+    regions: [bg]
     mday: 6
-  - name: The Independence Day
-    regions: [bg_en]
-    mday: 22
   - name: Ден на Независимостта
-    regions: [bg_bg]
+    regions: [bg]
     mday: 22
   11:
-  - name: Revival Leader's Day
-    regions: [bg_en]
-    mday: 1
   - name: Ден на Народните будители
-    regions: [bg_bg]
+    regions: [bg]
     mday: 1
   12:
-  - name: Christmas Eve
-    regions: [bg_en]
-    mday: 24
   - name: Бъдни вечер
-    regions: [bg_bg]
+    regions: [bg]
     mday: 24
-  - name: Christmas
-    regions: [bg_en]
+  - name: Рождество Христово. Коледа
+    regions: [bg]
     mday: 25
   - name: Рождество Христово. Коледа
-    regions: [bg_bg]
-    mday: 25
-  - name: Christmas
-    regions: [bg_en]
-    mday: 26
-  - name: Рождество Христово. Коледа
-    regions: [bg_bg]
+    regions: [bg]
     mday: 26
 
 tests:
   - given:
       date: '2015-01-01'
-      regions: ["bg_en"]
+      regions: ["bg"]
     expect:
-      name: "New Year's Day"
+      name: "Нова година"
   - given:
       date: '2015-03-03'
-      regions: ["bg_en"]
+      regions: ["bg"]
     expect:
-      name: 'Liberation Day'
+      name: "Освобожението на България"
   - given:
       date: '2015-04-10'
-      regions: ["bg_en"]
+      regions: ["bg"]
     expect:
-      name: 'Good Friday'
+      name: "Разпети петък"
   - given:
       date: '2015-04-11'
-      regions: ["bg_en"]
+      regions: ["bg"]
     expect:
-      name: 'Holy Saturday'
+      name: "Велика събота"
   - given:
       date: '2015-04-12'
-      regions: ["bg_en"]
+      regions: ["bg"]
     expect:
-      name: 'Easter Sunday'
+      name: "Възкресение Христово. Великден"
   - given:
       date: '2015-04-13'
-      regions: ["bg_en"]
+      regions: ["bg"]
     expect:
-      name: 'Easter Monday'
+      name: "Великденски понеделник"
   - given:
       date: '2015-05-01'
-      regions: ["bg_en"]
+      regions: ["bg"]
     expect:
-      name: 'Labour Day'
+      name: "Ден на труда"
   - given:
       date: '2015-05-06'
-      regions: ["bg_en"]
+      regions: ["bg"]
     expect:
-      name: "St. George's Day"
+      name: "Гергьовден. Ден на храбростта"
   - given:
       date: '2015-05-24'
-      regions: ["bg_en"]
+      regions: ["bg"]
     expect:
-      name: 'Slavic Literacy Day'
+      name: "Ден на славянската писменост"
   - given:
       date: '2015-09-06'
-      regions: ["bg_en"]
+      regions: ["bg"]
     expect:
-      name: 'Unification Day'
+      name: "Ден на Съединението"
   - given:
       date: '2015-09-22'
-      regions: ["bg_en"]
+      regions: ["bg"]
     expect:
-      name: 'The Independence Day'
+      name: "Ден на Независимостта"
   - given:
       date: '2015-11-01'
-      regions: ["bg_en"]
+      regions: ["bg"]
     expect:
-      name: "Revival Leader's Day"
+      name: "Ден на Народните будители"
   - given:
       date: '2015-12-24'
-      regions: ["bg_en"]
+      regions: ["bg"]
     expect:
-      name: 'Christmas Eve'
+      name: "Бъдни вечер"
   - given:
       date: '2015-12-25'
-      regions: ["bg_en"]
+      regions: ["bg"]
     expect:
-      name: 'Christmas'
+      name: "Рождество Христово. Коледа"
   - given:
       date: '2015-12-26'
-      regions: ["bg_en"]
+      regions: ["bg"]
     expect:
-      name: 'Christmas'
+      name: "Рождество Христово. Коледа"
