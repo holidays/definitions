@@ -70,6 +70,7 @@ defs:
   TR: ['tr.yaml']
   UA: ['ua.yaml']
   US: ['us.yaml', 'northamericainformal.yaml']
+  UZ: ['uz.yaml']
   VE: ['ve.yaml']
   VN: ['vn.yaml']
   ZA: ['za.yaml']
