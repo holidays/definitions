@@ -1,0 +1,526 @@
+# Uzbekistan holiday definitions for the Holidays gem!
+#
+# Public holidays (ishlanmaydigan bayram kunlari) are listed in Article 208 of
+# the Labour Code of 28 October 2022 (in force from 30 April 2023). Before it:
+# Article 131 of the Labour Code of 21 December 1995 and Law 669-XII of
+# 3 July 1992 on holidays. Names are in Uzbek (Latin script).
+#
+# * Navroʻz bayrami: a day off from 1991 (decree UP-143 of 12 February 1991).
+# * Mustaqillik kuni (Independence Day): from 1992 (Law 669-XII).
+# * Oʻzbekiston Respublikasi Konstitutsiyasi kuni (Constitution Day): Law
+#   724-XII of 8 December 1992 made 8 December a day off; listed from 1993.
+# * Oʻqituvchi va murabbiylar kuni (Teachers' and Mentors' Day): from 1997
+#   (Law 367-I of 27 December 1996).
+# * 9 May was Gʻalaba kuni (Victory Day) until 1998 and is Xotira va qadrlash
+#   kuni (Day of Remembrance and Honour) from 1999 (Law 772-I of 15 April 1999).
+# * Roʻza hayit (Eid al-Fitr) and Qurbon hayit (Eid al-Adha): the President
+#   sets the first day of each Eid every year by resolution (Eid al-Adha 2018:
+#   by decree), a few days before it. They are listed per year, 2006-2026,
+#   from the act on lex.uz or, for the six acts missing there (2011, 2012,
+#   2014 and 2015), its full text as published by the state news agency UzA.
+#   Eid al-Adha fell twice in 2006; only 30 December is listed, as no act for
+#   10 January was found. Earlier years are not included. Add new years as
+#   each resolution is published.
+# * Since 30 April 2023 (Article 208 of the 2022 Code), when a holiday falls on
+#   a day off, the day off moves to the next working day. The `observed` rules
+#   model the five-day week: a Saturday or Sunday holiday gives Monday off.
+#   On a six-day week only Sunday is a day off. The 1995 Code had no such rule,
+#   so nothing is observed before 30 April 2023.
+#
+# Extra days off and moved working days that the President's decree sets each
+# year (Article 208, part 3), such as 2 January, are not included.
+#
+# Years before 1992 are incomplete: Soviet holidays that were still observed
+# then are not included.
+#
+# Sources:
+# https://lex.uz/docs/6257288 (Labour Code 2022, Article 208; Russian: https://lex.uz/docs/6257291)
+# https://lex.uz/docs/-142859 (Labour Code 1995, Article 131; Russian: https://lex.uz/ru/docs/145261)
+# https://lex.uz/docs/102240 (Law 669-XII of 3 July 1992)
+# https://lex.uz/docs/225316 (decree UP-143 of 12 February 1991)
+# https://lex.uz/docs/20740 (Law 724-XII of 8 December 1992)
+# https://lex.uz/docs/6324664 (decree UP-270, days off in 2023)
+# https://lex.uz/docs/-6704048 (decree PF-213, days off in 2024)
+# https://lex.uz/docs/-7938920 (decree PF-257, days off in 2026)
+# Eid al-Fitr resolutions:
+# 2006 https://lex.uz/docs/2349178, 2007 https://lex.uz/docs/2352731,
+# 2008 https://lex.uz/docs/1445067, 2009 https://lex.uz/docs/1535942,
+# 2010 https://lex.uz/docs/1707969, 2011 https://uza.uz/posts/110482,
+# 2012 https://uza.uz/posts/110535, 2013 https://lex.uz/docs/2219963,
+# 2014 https://uza.uz/posts/110615, 2015 https://uza.uz/posts/110677,
+# 2016 https://lex.uz/docs/3187801, 2017 https://lex.uz/docs/3238672,
+# 2018 https://lex.uz/docs/3777357, 2019 https://lex.uz/docs/4358658,
+# 2020 https://lex.uz/docs/4819096, 2021 https://lex.uz/docs/5416179,
+# 2022 https://lex.uz/docs/5990054, 2023 https://lex.uz/docs/6438129,
+# 2024 https://lex.uz/docs/6873340, 2025 https://lex.uz/docs/7447449,
+# 2026 https://lex.uz/docs/8090629
+# Eid al-Adha resolutions:
+# 2006 https://lex.uz/docs/2349154, 2007 https://lex.uz/docs/2354725,
+# 2008 https://lex.uz/docs/1411498, 2009 https://lex.uz/docs/1550227,
+# 2010 https://lex.uz/docs/1723248, 2011 https://uza.uz/posts/110490,
+# 2012 https://lex.uz/docs/2357738, 2013 https://lex.uz/docs/2247919,
+# 2014 https://lex.uz/docs/2525571, 2015 https://uza.uz/posts/110685,
+# 2016 https://lex.uz/docs/3132004, 2017 https://lex.uz/docs/3319108,
+# 2018 https://lex.uz/docs/3865569, 2019 https://lex.uz/docs/4460093,
+# 2020 https://lex.uz/docs/4910250, 2021 https://lex.uz/docs/5509422,
+# 2022 https://lex.uz/docs/6089595, 2023 https://lex.uz/docs/6505605,
+# 2024 https://lex.uz/docs/6965698, 2025 https://lex.uz/docs/7549345,
+# 2026 https://lex.uz/docs/8212928
+
+---
+region_names:
+  uz: "Uzbekistan"
+months:
+  1:
+  - name: Yangi yil # New Year's Day
+    regions: [uz]
+    mday: 1
+    year_ranges:
+      until: 2023
+  - name: Yangi yil
+    regions: [uz]
+    mday: 1
+    year_ranges:
+      from: 2024
+    observed: to_monday_if_weekend(date)
+  3:
+  - name: Xotin-qizlar kuni # Women's Day
+    regions: [uz]
+    mday: 8
+    year_ranges:
+      until: 2023
+  - name: Xotin-qizlar kuni
+    regions: [uz]
+    mday: 8
+    year_ranges:
+      from: 2024
+    observed: to_monday_if_weekend(date)
+  - name: Navroʻz bayrami # Nowruz
+    regions: [uz]
+    mday: 21
+    year_ranges:
+      between:
+        start: 1991
+        end: 2023
+  - name: Navroʻz bayrami
+    regions: [uz]
+    mday: 21
+    year_ranges:
+      from: 2024
+    observed: to_monday_if_weekend(date)
+  - name: Roʻza hayit # Eid al-Fitr 2025
+    regions: [uz]
+    mday: 30
+    year_ranges:
+      limited: [2025]
+    observed: to_monday_if_weekend(date)
+  - name: Roʻza hayit # Eid al-Fitr 2026
+    regions: [uz]
+    mday: 20
+    year_ranges:
+      limited: [2026]
+    observed: to_monday_if_weekend(date)
+  4:
+  - name: Roʻza hayit # Eid al-Fitr 2023
+    regions: [uz]
+    mday: 21
+    year_ranges:
+      limited: [2023]
+  - name: Roʻza hayit # Eid al-Fitr 2024
+    regions: [uz]
+    mday: 10
+    year_ranges:
+      limited: [2024]
+    observed: to_monday_if_weekend(date)
+  5:
+  - name: Gʻalaba kuni # Victory Day
+    regions: [uz]
+    mday: 9
+    year_ranges:
+      until: 1998
+  - name: Xotira va qadrlash kuni # Day of Remembrance and Honour
+    regions: [uz]
+    mday: 9
+    year_ranges:
+      between:
+        start: 1999
+        end: 2022
+  - name: Xotira va qadrlash kuni
+    regions: [uz]
+    mday: 9
+    year_ranges:
+      from: 2023
+    observed: to_monday_if_weekend(date)
+  - name: Roʻza hayit # Eid al-Fitr 2020
+    regions: [uz]
+    mday: 24
+    year_ranges:
+      limited: [2020]
+  - name: Roʻza hayit # Eid al-Fitr 2021
+    regions: [uz]
+    mday: 13
+    year_ranges:
+      limited: [2021]
+  - name: Roʻza hayit # Eid al-Fitr 2022
+    regions: [uz]
+    mday: 2
+    year_ranges:
+      limited: [2022]
+  - name: Qurbon hayit # Eid al-Adha 2026
+    regions: [uz]
+    mday: 27
+    year_ranges:
+      limited: [2026]
+    observed: to_monday_if_weekend(date)
+  6:
+  - name: Roʻza hayit # Eid al-Fitr 2017
+    regions: [uz]
+    mday: 26
+    year_ranges:
+      limited: [2017]
+  - name: Roʻza hayit # Eid al-Fitr 2018
+    regions: [uz]
+    mday: 15
+    year_ranges:
+      limited: [2018]
+  - name: Roʻza hayit # Eid al-Fitr 2019
+    regions: [uz]
+    mday: 5
+    year_ranges:
+      limited: [2019]
+  - name: Qurbon hayit # Eid al-Adha 2023
+    regions: [uz]
+    mday: 28
+    year_ranges:
+      limited: [2023]
+    observed: to_monday_if_weekend(date)
+  - name: Qurbon hayit # Eid al-Adha 2024
+    regions: [uz]
+    mday: 16
+    year_ranges:
+      limited: [2024]
+    observed: to_monday_if_weekend(date)
+  - name: Qurbon hayit # Eid al-Adha 2025
+    regions: [uz]
+    mday: 6
+    year_ranges:
+      limited: [2025]
+    observed: to_monday_if_weekend(date)
+  7:
+  - name: Roʻza hayit # Eid al-Fitr 2014
+    regions: [uz]
+    mday: 28
+    year_ranges:
+      limited: [2014]
+  - name: Roʻza hayit # Eid al-Fitr 2015
+    regions: [uz]
+    mday: 18
+    year_ranges:
+      limited: [2015]
+  - name: Roʻza hayit # Eid al-Fitr 2016
+    regions: [uz]
+    mday: 6
+    year_ranges:
+      limited: [2016]
+  - name: Qurbon hayit # Eid al-Adha 2020
+    regions: [uz]
+    mday: 31
+    year_ranges:
+      limited: [2020]
+  - name: Qurbon hayit # Eid al-Adha 2021
+    regions: [uz]
+    mday: 20
+    year_ranges:
+      limited: [2021]
+  - name: Qurbon hayit # Eid al-Adha 2022
+    regions: [uz]
+    mday: 9
+    year_ranges:
+      limited: [2022]
+  8:
+  - name: Roʻza hayit # Eid al-Fitr 2011
+    regions: [uz]
+    mday: 31
+    year_ranges:
+      limited: [2011]
+  - name: Roʻza hayit # Eid al-Fitr 2012
+    regions: [uz]
+    mday: 19
+    year_ranges:
+      limited: [2012]
+  - name: Roʻza hayit # Eid al-Fitr 2013
+    regions: [uz]
+    mday: 9
+    year_ranges:
+      limited: [2013]
+  - name: Qurbon hayit # Eid al-Adha 2018
+    regions: [uz]
+    mday: 21
+    year_ranges:
+      limited: [2018]
+  - name: Qurbon hayit # Eid al-Adha 2019
+    regions: [uz]
+    mday: 11
+    year_ranges:
+      limited: [2019]
+  9:
+  - name: Mustaqillik kuni # Independence Day
+    regions: [uz]
+    mday: 1
+    year_ranges:
+      between:
+        start: 1992
+        end: 2022
+  - name: Mustaqillik kuni
+    regions: [uz]
+    mday: 1
+    year_ranges:
+      from: 2023
+    observed: to_monday_if_weekend(date)
+  - name: Roʻza hayit # Eid al-Fitr 2009
+    regions: [uz]
+    mday: 21
+    year_ranges:
+      limited: [2009]
+  - name: Roʻza hayit # Eid al-Fitr 2010
+    regions: [uz]
+    mday: 10
+    year_ranges:
+      limited: [2010]
+  - name: Qurbon hayit # Eid al-Adha 2015
+    regions: [uz]
+    mday: 24
+    year_ranges:
+      limited: [2015]
+  - name: Qurbon hayit # Eid al-Adha 2016
+    regions: [uz]
+    mday: 12
+    year_ranges:
+      limited: [2016]
+  - name: Qurbon hayit # Eid al-Adha 2017
+    regions: [uz]
+    mday: 1
+    year_ranges:
+      limited: [2017]
+  10:
+  - name: Oʻqituvchi va murabbiylar kuni # Teachers' and Mentors' Day
+    regions: [uz]
+    mday: 1
+    year_ranges:
+      between:
+        start: 1997
+        end: 2022
+  - name: Oʻqituvchi va murabbiylar kuni
+    regions: [uz]
+    mday: 1
+    year_ranges:
+      from: 2023
+    observed: to_monday_if_weekend(date)
+  - name: Roʻza hayit # Eid al-Fitr 2006
+    regions: [uz]
+    mday: 23
+    year_ranges:
+      limited: [2006]
+  - name: Roʻza hayit # Eid al-Fitr 2007
+    regions: [uz]
+    mday: 13
+    year_ranges:
+      limited: [2007]
+  - name: Roʻza hayit # Eid al-Fitr 2008
+    regions: [uz]
+    mday: 1
+    year_ranges:
+      limited: [2008]
+  - name: Qurbon hayit # Eid al-Adha 2012
+    regions: [uz]
+    mday: 26
+    year_ranges:
+      limited: [2012]
+  - name: Qurbon hayit # Eid al-Adha 2013
+    regions: [uz]
+    mday: 15
+    year_ranges:
+      limited: [2013]
+  - name: Qurbon hayit # Eid al-Adha 2014
+    regions: [uz]
+    mday: 4
+    year_ranges:
+      limited: [2014]
+  11:
+  - name: Qurbon hayit # Eid al-Adha 2009
+    regions: [uz]
+    mday: 27
+    year_ranges:
+      limited: [2009]
+  - name: Qurbon hayit # Eid al-Adha 2010
+    regions: [uz]
+    mday: 16
+    year_ranges:
+      limited: [2010]
+  - name: Qurbon hayit # Eid al-Adha 2011
+    regions: [uz]
+    mday: 6
+    year_ranges:
+      limited: [2011]
+  12:
+  - name: Oʻzbekiston Respublikasi Konstitutsiyasi kuni # Constitution Day
+    regions: [uz]
+    mday: 8
+    year_ranges:
+      between:
+        start: 1993
+        end: 2022
+  - name: Oʻzbekiston Respublikasi Konstitutsiyasi kuni
+    regions: [uz]
+    mday: 8
+    year_ranges:
+      from: 2023
+    observed: to_monday_if_weekend(date)
+  - name: Qurbon hayit # Eid al-Adha 2006
+    regions: [uz]
+    mday: 30
+    year_ranges:
+      limited: [2006]
+  - name: Qurbon hayit # Eid al-Adha 2007
+    regions: [uz]
+    mday: 19
+    year_ranges:
+      limited: [2007]
+  - name: Qurbon hayit # Eid al-Adha 2008
+    regions: [uz]
+    mday: 8
+    year_ranges:
+      limited: [2008]
+tests:
+  - given:
+      date: ['1992-01-01', '2026-01-01']
+      regions: ["uz"]
+    expect:
+      name: "Yangi yil"
+  - given:
+      date: ['1992-03-08', '2026-03-08']
+      regions: ["uz"]
+    expect:
+      name: "Xotin-qizlar kuni"
+  - given:
+      date: ['1991-03-21', '2026-03-21']
+      regions: ["uz"]
+    expect:
+      name: "Navroʻz bayrami"
+  - given:
+      date: ['1992-05-09', '1998-05-09']
+      regions: ["uz"]
+    expect:
+      name: "Gʻalaba kuni"
+  - given:
+      date: ['1999-05-09', '2026-05-09']
+      regions: ["uz"]
+    expect:
+      name: "Xotira va qadrlash kuni"
+  - given:
+      date: ['1992-09-01', '2026-09-01']
+      regions: ["uz"]
+    expect:
+      name: "Mustaqillik kuni"
+  - given:
+      date: ['1997-10-01', '2026-10-01']
+      regions: ["uz"]
+    expect:
+      name: "Oʻqituvchi va murabbiylar kuni"
+  - given:
+      date: '1996-10-01'
+      regions: ["uz"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1993-12-08', '2026-12-08']
+      regions: ["uz"]
+    expect:
+      name: "Oʻzbekiston Respublikasi Konstitutsiyasi kuni"
+  - given:
+      date: ['2006-10-23', '2007-10-13', '2009-09-21', '2010-09-10', '2011-08-31', '2012-08-19', '2013-08-09', '2014-07-28', '2015-07-18', '2016-07-06', '2017-06-26', '2018-06-15', '2019-06-05', '2020-05-24', '2021-05-13', '2022-05-02', '2023-04-21', '2024-04-10', '2025-03-30', '2026-03-20']
+      regions: ["uz"]
+    expect:
+      name: "Roʻza hayit"
+  - given:
+      date: ['2006-12-30', '2007-12-19', '2009-11-27', '2010-11-16', '2011-11-06', '2012-10-26', '2013-10-15', '2014-10-04', '2015-09-24', '2016-09-12', '2018-08-21', '2019-08-11', '2020-07-31', '2021-07-20', '2022-07-09', '2023-06-28', '2024-06-16', '2025-06-06', '2026-05-27']
+      regions: ["uz"]
+    expect:
+      name: "Qurbon hayit"
+  - given:
+      date: ['2006-12-31', '2007-12-20', '2009-09-20', '2013-08-08', '2016-09-11', '2017-06-25', '2019-06-04']
+      regions: ["uz"]
+    expect:
+      holiday: false
+  - given:
+      date: '2023-10-02'
+      regions: ["uz"]
+      options: ["observed"]
+    expect:
+      name: "Oʻqituvchi va murabbiylar kuni"
+  - given:
+      date: '2024-06-17'
+      regions: ["uz"]
+      options: ["observed"]
+    expect:
+      name: "Qurbon hayit"
+  - given:
+      date: '2024-09-02'
+      regions: ["uz"]
+      options: ["observed"]
+    expect:
+      name: "Mustaqillik kuni"
+  - given:
+      date: '2024-12-09'
+      regions: ["uz"]
+      options: ["observed"]
+    expect:
+      name: "Oʻzbekiston Respublikasi Konstitutsiyasi kuni"
+  - given:
+      date: '2025-03-10'
+      regions: ["uz"]
+      options: ["observed"]
+    expect:
+      name: "Xotin-qizlar kuni"
+  - given:
+      date: '2025-03-31'
+      regions: ["uz"]
+      options: ["observed"]
+    expect:
+      name: "Roʻza hayit"
+  - given:
+      date: '2026-03-09'
+      regions: ["uz"]
+      options: ["observed"]
+    expect:
+      name: "Xotin-qizlar kuni"
+  - given:
+      date: '2026-03-23'
+      regions: ["uz"]
+      options: ["observed"]
+    expect:
+      name: "Navroʻz bayrami"
+  - given:
+      date: '2026-05-11'
+      regions: ["uz"]
+      options: ["observed"]
+    expect:
+      name: "Xotira va qadrlash kuni"
+  - given:
+      date: ['2022-01-01', '2023-01-01']
+      regions: ["uz"]
+      options: ["observed"]
+    expect:
+      name: "Yangi yil"
+  - given:
+      date: '2022-07-09'
+      regions: ["uz"]
+      options: ["observed"]
+    expect:
+      name: "Qurbon hayit"
+  - given:
+      date: '2022-10-01'
+      regions: ["uz"]
+      options: ["observed"]
+    expect:
+      name: "Oʻqituvchi va murabbiylar kuni"
