@@ -122,7 +122,7 @@ months:
     year_ranges:
       - before: 2025
   - name: ANZAC Day # ANZAC DAY ACTUAL
-    regions: [au_nsw, au_sa, au_tas, au_vic, au_wa, au_nt]
+    regions: [au_nsw, au_sa, au_tas, au_vic, au_wa]
     mday: 25
     year_ranges:
       - after: 2026
@@ -143,8 +143,13 @@ months:
     observed: to_monday_if_sunday(date)
     year_ranges:
       - after: 2027
+  - name: Additional public holiday for ANZAC Day
+    regions: [au_act]
+    mday: 25
+    year_ranges:
+      - limited: 2027
   - name: ANZAC Day
-    regions: [au_qld]
+    regions: [au_qld, au_nt]
     mday: 25
     function: to_monday_if_sunday(date)
     year_ranges:
@@ -316,21 +321,46 @@ months:
   - name: Boxing Day # BOXING DAY STATIC ACTUAL - Recognised by ALL states expect for NT/SA
     regions: [au_act, au_nsw, au_qld, au_vic, au_wa]
     mday: 26
-  - name: Boxing Day # BOXING DAY SA SUBSTITUTE - SA only substitutes Boxing Day if it falls on a Monday
-    regions: [au_sa, au_nt]
+  - name: Boxing Day # BOXING DAY NT SUBSTITUTE - NT only substitutes Boxing Day if it falls on a Monday
+    regions: [au_nt]
     mday: 26
     function: to_tuesday_if_monday(date)
-  - name: Additional public holiday Boxing Day # ADDITIONAL BOXING DAY - Recognised by ALL states expect for NT / TAS
-    regions: [au_act, au_nsw, au_qld, au_vic, au_wa, au_sa, au_nt]
+  - name: Boxing Day # BOXING DAY SA SUBSTITUTE PRE PUBLIC HOLIDAYS ACT 2023 - SA only substituted Boxing Day if it fell on a Monday
+    regions: [au_sa]
+    mday: 26
+    function: to_tuesday_if_monday(date)
+    year_ranges:
+      - before: 2023
+  - name: Additional public holiday Boxing Day # ADDITIONAL BOXING DAY - Recognised by ALL states expect for TAS, and SA from the Public Holidays Act 2023
+    regions: [au_act, au_nsw, au_qld, au_vic, au_wa, au_nt]
     mday: 26
     function: additional_holiday_if_on_weekend(date)
+  - name: Additional public holiday Boxing Day # ADDITIONAL BOXING DAY SA PRE PUBLIC HOLIDAYS ACT 2023
+    regions: [au_sa]
+    mday: 26
+    function: additional_holiday_if_on_weekend(date)
+    year_ranges:
+      - before: 2023
   - name: Boxing Day # BOXING DAY OBSERVED - Only NT & TAS as they dont have an additional observed if on weekend
     regions: [au_tas] # SA to be moved to additional setup in 2021 (2020 has no additionals)
     mday: 26
     observed: to_tuesday_if_sunday_or_monday_if_saturday(date)
-  - name: Proclamation Day
+  - name: Proclamation Day # SA PROCLAMATION DAY PRE PUBLIC HOLIDAYS ACT 2023 - moved off the weekend, or to the Tuesday if on a Monday
     regions: [au_sa]
     function: to_weekday_if_boxing_weekend_from_year_or_to_tuesday_if_monday(year)
+    year_ranges:
+      - before: 2023
+  - name: Proclamation Day # SA PROCLAMATION DAY FROM 2024 - Public Holidays Act 2023 s3(1)(l) makes 26 December a holiday on any day of the week
+    regions: [au_sa]
+    mday: 26
+    year_ranges:
+      - after: 2024
+  - name: Additional public holiday for Proclamation Day # ADDITIONAL PROCLAMATION DAY SA FROM 2024 - Public Holidays Act 2023 s3(3)
+    regions: [au_sa]
+    mday: 26
+    function: additional_proclamation_day(date)
+    year_ranges:
+      - after: 2024
 
 methods:
   afl_grand_final:
@@ -500,6 +530,18 @@ methods:
       else
         date
       end
+  additional_proclamation_day:
+    # SA Public Holidays Act 2023 s3(3): the following Monday if Proclamation Day falls on a Saturday, the following Tuesday if it falls on a Sunday or Monday
+    arguments: date
+    source: |
+      case date.wday
+      when 6, 0
+        date + 2
+      when 1
+        date + 1
+      else
+        nil
+      end
   to_monday_if_saturday_or_to_tuesday_if_sunday_or_monday: # NT/SA has boxing day on tuesday if on monday instead
     arguments: date
     source: |
@@ -542,9 +584,26 @@ tests:
       name: 'ANZAC Day'
   - given:
       date: ['2026-04-25', '2027-04-25']
-      regions: ["au_nsw", "au_vic", "au_tas", "au_sa", "au_wa", "au_nt"]
+      regions: ["au_nsw", "au_vic", "au_tas", "au_sa", "au_wa"]
     expect:
       name: 'ANZAC Day'
+  - given:
+      # NT: stays on 25th when on a Saturday
+      date: ['2026-04-25', '2028-04-25']
+      regions: ["au_nt"]
+    expect:
+      name: 'ANZAC Day'
+  - given:
+      # NT: moves to Monday when on a Sunday
+      date: ['2027-04-26', '2032-04-26']
+      regions: ["au_nt"]
+    expect:
+      name: 'ANZAC Day'
+  - given:
+      date: ['2027-04-25', '2032-04-25']
+      regions: ["au_nt"]
+    expect:
+      holiday: false
   - given:
       # ACT 2026: actual day is a public holiday
       date: ['2026-04-25']
@@ -570,6 +629,20 @@ tests:
       options: ["observed"]
     expect:
       name: 'ANZAC Day'
+  - given:
+      # ACT 2027: ANZAC Day is observed on Monday 26 April, and Sunday 25 April is an additional public holiday
+      date: '2027-04-25'
+      regions: ["au_act"]
+      options: ["observed"]
+    expect:
+      name: 'Additional public holiday for ANZAC Day'
+  - given:
+      # ACT 2028+: no additional public holiday when ANZAC Day falls on a Sunday
+      date: '2032-04-25'
+      regions: ["au_act"]
+      options: ["observed"]
+    expect:
+      holiday: false
   - given:
       # ACT 2027+: stays on 25th (only moves if Sunday)
       date: ['2028-04-25', '2029-04-25', '2030-04-25', '2031-04-25', '2033-04-25', '2034-04-25', '2035-04-25']
@@ -1176,5 +1249,29 @@ tests:
   - given:
       date: '2026-04-05'
       regions: ["au_tas", "au_tas_south", "au_tas_north"]
+    expect:
+      holiday: false
+  - given:
+      # SA from Public Holidays Act 2023: 26 December is Proclamation Day, not Boxing Day
+      date: ['2026-12-26', '2027-12-26', '2028-12-26', '2033-12-26']
+      regions: ["au_sa"]
+    expect:
+      name: 'Proclamation Day'
+  - given:
+      # SA from Public Holidays Act 2023: Saturday Proclamation Day adds the following Monday
+      date: '2026-12-28'
+      regions: ["au_sa"]
+    expect:
+      name: 'Additional public holiday for Proclamation Day'
+  - given:
+      # SA from Public Holidays Act 2023: Sunday or Monday Proclamation Day adds the following Tuesday
+      date: ['2027-12-28', '2033-12-27']
+      regions: ["au_sa"]
+    expect:
+      name: 'Additional public holiday for Proclamation Day'
+  - given:
+      # SA from Public Holidays Act 2023: no additional day when Proclamation Day is on a weekday other than Monday
+      date: ['2028-12-27', '2028-12-28']
+      regions: ["au_sa"]
     expect:
       holiday: false
