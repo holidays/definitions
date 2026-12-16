@@ -51,6 +51,20 @@ months:
   - name: Πρωτομαγιά
     regions: [gr]
     mday: 1
+    year_ranges:
+      until: 2023
+  # 1 May 2024 fell in Holy Week: moved to Tuesday 7 May by Ministry of Labour
+  # decision 15102/2024 (Government Gazette B' 1406/04.03.2024)
+  - name: Πρωτομαγιά
+    regions: [gr]
+    mday: 7
+    year_ranges:
+      limited: [2024]
+  - name: Πρωτομαγιά
+    regions: [gr]
+    mday: 1
+    year_ranges:
+      from: 2025
   8:
   - name: Κοίμηση της Θεοτόκου
     regions: [gr]
@@ -158,3 +172,18 @@ tests:
       options: ["informal"]
     expect:
       name: "Δεύτερη ημέρα των Χριστουγέννων"
+  - given:
+      date: '2024-05-07'
+      regions: ["gr"]
+    expect:
+      name: "Πρωτομαγιά"
+  - given:
+      date: '2024-05-01'
+      regions: ["gr"]
+    expect:
+      holiday: false
+  - given:
+      date: ['2023-05-01', '2025-05-01']
+      regions: ["gr"]
+    expect:
+      name: "Πρωτομαγιά"
