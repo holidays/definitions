@@ -66,6 +66,14 @@ months:
     regions: [mx]
     mday: 16
   10:
+  # Ley Federal del Trabajo art. 74 VII: a day off on the day the federal executive
+  # power is handed over, every six years. It was 1 December until the reform
+  # published in the DOF on 30 September 2024, and 1 October from 2024.
+  - name: Transmisión del Poder Ejecutivo Federal
+    regions: [mx]
+    mday: 1
+    year_ranges:
+      limited: [2024, 2030, 2036, 2042, 2048, 2054, 2060, 2066, 2072, 2078, 2084, 2090, 2096]
   - name: Día de la Raza
     regions: [mx]
     mday: 12
@@ -84,6 +92,11 @@ months:
     regions: [mx]
     wday: 1
   12:
+  - name: Transmisión del Poder Ejecutivo Federal
+    regions: [mx]
+    mday: 1
+    year_ranges:
+      limited: [1970, 1976, 1982, 1988, 1994, 2000, 2006, 2012, 2018]
   - name: Día de la Virgen de Guadalupe
     regions: [mx]
     mday: 12
@@ -161,3 +174,13 @@ tests:
       options: ["informal"]
     expect:
       name: "Navidad"
+  - given:
+      date: ['2018-12-01', '2024-10-01', '2030-10-01']
+      regions: ["mx"]
+    expect:
+      name: "Transmisión del Poder Ejecutivo Federal"
+  - given:
+      date: ['2019-12-01', '2024-12-01', '2025-10-01']
+      regions: ["mx"]
+    expect:
+      holiday: false
