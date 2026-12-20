@@ -5,6 +5,11 @@ region_names:
   ca: "Canada"
   us: "United States"
 months:
+  0:
+  - name: Hanukkah
+    regions: [us, ca]
+    function: hanukkah(year)
+    type: informal
   2:
   - name: Groundhog Day
     regions: [us, ca]
@@ -62,6 +67,17 @@ months:
     type: informal
 
 tests:
+  - given:
+      date: ['2023-12-08', '2024-12-26', '2025-12-15', '2026-12-05', '2027-12-25', '2028-12-13']
+      regions: ["us", "ca"]
+      options: ["informal"]
+    expect:
+      name: "Hanukkah"
+  - given:
+      date: ['2025-12-15', '2026-12-05']
+      regions: ["us", "ca"]
+    expect:
+      holiday: false
   - given:
       date: '2013-02-02'
       regions: ["us"]
