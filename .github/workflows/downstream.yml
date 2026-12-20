@@ -79,3 +79,38 @@ jobs:
       - name: Run tests
         working-directory: go-holidays
         run: make test
+
+  downstream-python:
+    name: Python (python-holidays)
+    if: github.event_name != 'schedule' || github.repository == 'holidays/definitions'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout definitions
+        uses: actions/checkout@93cb6efe18208431cddfb8368fd83d5badbf9bfd #v5.0.1
+        with:
+          path: definitions-src
+
+      - name: Clone python-holidays repository
+        run: git clone https://github.com/holidays/python-holidays.git python-holidays
+
+      - name: Setup uv
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 #v10.4.2
+        with:
+          python-version: '3.14'
+          working-directory: python-holidays
+
+      - name: Install definitions into python-holidays
+        working-directory: python-holidays
+        run: |
+          git rm -f definitions || true
+          rm -rf .git/modules/definitions
+          git config -f .git/config --remove-section submodule.definitions 2>/dev/null || true
+          cp -r ../definitions-src definitions
+
+      - name: Generate definitions
+        working-directory: python-holidays
+        run: make generate
+
+      - name: Run tests
+        working-directory: python-holidays
+        run: make test
