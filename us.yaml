@@ -6,7 +6,7 @@
 # - Add missing holiday information for a whole bunch of US states
 # - Correct some existing holiday information
 # - Add custom functions for Georgia’s State Holiday, Lee-Jackson Day and Election Day
-# - Add custom functions for Rosh Hashanah and Yom Kippur with pre-defined dates from 2014 to 2020
+# - Add custom functions for Rosh Hashanah and Yom Kippur
 # - Add missing tests and correct existing tests
 # - Add helpful comments
 # - Add a lot of used sources
@@ -962,7 +962,7 @@ tests:
     expect:
       holiday: false
   - given:
-      date: ['2017-9-21', '2018-9-10', '2019-9-30']
+      date: ['1999-9-11', '2013-9-5', '2017-9-21', '2018-9-10', '2019-9-30', '2021-9-7', '2026-9-12', '2027-10-2', '2040-9-8']
       regions: ["us_tx"]
     expect:
       name: "Rosh Hashanah"
@@ -973,7 +973,7 @@ tests:
     expect:
       holiday: false
   - given:
-      date: ['2017-9-30', '2018-9-19', '2019-10-9']
+      date: ['1999-9-20', '2013-9-14', '2017-9-30', '2018-9-19', '2019-10-9', '2021-9-16', '2026-9-21', '2027-10-11', '2040-9-17']
       regions: ["us_tx"]
     expect:
       name: "Yom Kippur"
