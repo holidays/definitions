@@ -77,6 +77,19 @@ module Definitions
         if e.has_key?("holiday") && ![true, false].include?(e["holiday"])
           err!("Test contains invalid holiday value (must be true/false)")
         end
+
+        if e["holiday"] != false
+          err!("Test expectations for holidays must contain name key") unless e.has_key?("name")
+
+          name = e["name"]
+          name_missing = name.nil? || name.empty?
+          err!("Test expectation names cannot be blank for holidays") if name_missing
+        else
+          err!("Test expectation names cannot be present for non-holidays") if e.has_key?("name")
+        end
+
+        extra_keys = e.keys - ["name", "holiday"]
+        err!("Test expectation has invalid keys: #{extra_keys.join(", ")}") if extra_keys.any?
       end
     end
   end
