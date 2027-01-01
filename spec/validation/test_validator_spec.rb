@@ -160,7 +160,67 @@ describe Definitions::Validation::Test do
         it 'raises error if holiday flag value not valid' do
           tests.first["expect"]["holiday"] = "blah"
           expect { subject.call(tests) }.to raise_error(Definitions::Errors::InvalidTest) { |e|
-            expect(e.message).to include"Test contains invalid holiday value (must be true/false)"
+            expect(e.message).to include "Test contains invalid holiday value (must be true/false)"
+          }
+        end
+
+        it 'raises error if name is set for a non-holiday' do
+          tests.first["expect"]["holiday"] = false
+          expect { subject.call(tests) }.to raise_error(Definitions::Errors::InvalidTest) { |e|
+            expect(e.message).to include "Test expectation names cannot be present for non-holidays"
+          }
+        end
+
+        it 'raises error if name is not set for an implicit holiday' do
+          tests.first["expect"].delete("name")
+          expect { subject.call(tests) }.to raise_error(Definitions::Errors::InvalidTest) { |e|
+            expect(e.message).to include "Test expectations for holidays must contain name key"
+          }
+        end
+
+        it 'raises error if name is not set for an explicit holiday' do
+          tests.first["expect"].delete("name")
+          tests.first["expect"]["holiday"] = true
+          expect { subject.call(tests) }.to raise_error(Definitions::Errors::InvalidTest) { |e|
+            expect(e.message).to include "Test expectations for holidays must contain name key"
+          }
+        end
+
+        it 'raises error if name is nil for an implicit holiday' do
+          tests.first["expect"]["name"] = nil
+          expect { subject.call(tests) }.to raise_error(Definitions::Errors::InvalidTest) { |e|
+            expect(e.message).to include "Test expectation names cannot be blank for holidays"
+          }
+        end
+
+        it 'raises error if name is nil for an explicit holiday' do
+          tests.first["expect"]["name"] = nil
+          tests.first["expect"]["holiday"] = true
+          expect { subject.call(tests) }.to raise_error(Definitions::Errors::InvalidTest) { |e|
+            expect(e.message).to include "Test expectation names cannot be blank for holidays"
+          }
+        end
+
+        it 'raises error if name is empty for an implicit holiday' do
+          tests.first["expect"]["name"] = ""
+          expect { subject.call(tests) }.to raise_error(Definitions::Errors::InvalidTest) { |e|
+            expect(e.message).to include "Test expectation names cannot be blank for holidays"
+          }
+        end
+
+        it 'raises error if name is empty for an explicit holiday' do
+          tests.first["expect"]["name"] = ""
+          tests.first["expect"]["holiday"] = true
+          expect { subject.call(tests) }.to raise_error(Definitions::Errors::InvalidTest) { |e|
+            expect(e.message).to include "Test expectation names cannot be blank for holidays"
+          }
+        end
+
+        it 'raises error if there are unexpected keys' do
+          tests.first["expect"]["holyday"] = true
+          tests.first["expect"]["other"] = "foo"
+          expect { subject.call(tests) }.to raise_error(Definitions::Errors::InvalidTest) { |e|
+            expect(e.message).to include "Test expectation has invalid keys: holyday, other"
           }
         end
       end
