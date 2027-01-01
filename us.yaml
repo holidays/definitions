@@ -369,15 +369,1480 @@ months:
     regions: [us_tx]
     function: yom_kippur(year)
   10:
+  # Columbus Day has been a federal holiday on the second Monday in October
+  # since January 1, 1971 (Pub. L. 90-363; 5 U.S.C. 6103(a)). Before that, a
+  # joint resolution of April 30, 1934 (48 Stat. 657) asked the President to
+  # proclaim October 12 each year as Columbus Day, and the states set their own
+  # days. The earliest state law found is Colorado's, of 1907.
+  # https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partIII-subpartE-chap61-subchapI-sec6103.htm
+  # https://www.govinfo.gov/content/pkg/STATUTE-82/pdf/STATUTE-82-Pg250.pdf
+  # https://www.govinfo.gov/content/pkg/STATUTE-48/pdf/STATUTE-48-Pg657.pdf
+  #
+  # "Formal" means most state employees get the day off with pay. "Informal"
+  # means a state law names the day but state offices stay open. Few records
+  # before 1971 say whether offices closed. Where one does, it decides the type:
+  # formal for MI (1910), informal for KS (1911). Otherwise, where the same law
+  # appears to have gone on past 1971, the earlier years take the type that
+  # later records give it: formal for CO, MO, NM and TX, informal for FL, KY, LA
+  # and WI. Otherwise an entry before 1971 is formal when the law made the day a
+  # general legal or public holiday, and informal when the law kept it to
+  # commercial paper, courts or schools, or left it to a proclamation. IL and NE
+  # are informal before 1971 because their early laws covered only commercial
+  # paper. They are formal from 1971 because their state offices close on the
+  # day now; the law that first gave state employees the day was not found. AR
+  # is informal for the reasons in its comment, and OK because its law kept
+  # process and other business lawful on the day. CO, MO, AR, KS and MI made the
+  # day a public or legal holiday but kept it from commercial paper and judicial
+  # proceedings, so the words don't settle the type; for them it rests on these
+  # records.
+  #
+  # The act that moved a state's day to the second Monday was read for AL, DE,
+  # IL, IN, MA, MD, ME, MN, ND, OH, WA and WI, the act that added it for NC, and
+  # the 1971 acts that name "the second Monday in October" for HI and SD. The
+  # comments give each act, except for these, each in force January 1, 1971: DE
+  # 1969 ch. 14, IL P.A. 76-53 to 76-55 and ND 1969 ch. 80. For FL (ch. 69-24),
+  # MT (1969 ch. 89), NH (1969 ch. 35) and NJ (1969 ch. 132) only the code's
+  # history note was read, and for TX the Legislative Reference Library's note
+  # that the day was "changed to the second Monday in October (HB 112, 61st R.S.
+  # 1969)". Every other entry on the second Monday from 1971 assumes the state
+  # moved with the federal day on January 1, 1971.
+  # https://babel.hathitrust.org/cgi/pt?id=uiug.30112120246043&seq=154
+  # https://ndlegis.gov/api/assembly/sessionlaws/1969/pdf/gnlpr.pdf
+  # https://lrl.texas.gov/legis/billsearch/BillDetails.cfm?legSession=61-0&billTypeDetail=HB&billnumberDetail=112
+  # https://www.flsenate.gov/Laws/Statutes/2025/683.01
+  # https://mca.legmt.gov/bills/mca/title_0010/chapter_0010/part_0020/section_0160/0010-0010-0020-0160.html
+  # https://law.justia.com/codes/new-jersey/title-36/section-36-1-1/
+  #
+  # - IL: P.A. 76-55 amended a 1963 act under which the day is "a holiday, to be
+  #   known as "Christopher Columbus Day"", kept with ceremonies and exercises.
+  #   The entries follow the legal-holiday list in § 17 (P.A. 76-53, now 205
+  #   ILCS 630/17), which says "Columbus Day".
+  #   https://babel.hathitrust.org/cgi/pt?id=uiug.30112120246043&seq=154
+  #   https://www.ilga.gov/Documents/legislation/ilcs/documents/020506300K17.htm
+  #
+  # "BoS" is the Council of State Governments' Book of the States, whose state
+  # employee paid holiday tables (editions 1982-83 to 1996-97) are the evidence
+  # for several boundary years. Each edition gives the dates for the first year
+  # in its title, and a boundary year taken from it is approximate.
+  #
+  # Each name is the one in the state's law for those years, with uniform
+  # capitals. Where the law gives the day no name (NH until 1970, WI from 1972)
+  # or its text was not found (LA from 1910 to 1917, VA and WY before 1971, GU
+  # from 1971 to 2002), the entry says "Columbus Day".
+  #
+  # Where the act that first made the day a holiday was not found, the entry
+  # starts at the first edition of a source that lists the state, and its
+  # comment says so. An entry before 1971 moves a Sunday October 12 to the
+  # Monday only where the state's law says so, and splits its years where that
+  # rule came later. The federal day before 1971 was only a proclamation, so it
+  # is informal. A state with no law of its own takes it, as does one whose own
+  # law was an informal Columbus Day on October 12 (AR, KS, KY, ME, NV, OK).
+  # Exclusions have no year ranges, so each excluded state has entries of its
+  # own for all of 1934 to 1970, including the years it had no law.
   - name: Columbus Day
-    week: 2
-    regions: [us_al, us_az, us_co, us_ct, us_dc, us_ga, us_id, us_il, us_in, us_ma, us_md, us_me, us_mo, us_mt, us_ne, us_nj, us_nm, us_ny, us_oh, us_pa, us_ri, us_ut, us_va, us_wv]
-    wday: 1
-  - name: Columbus Day
-    week: 2
-    regions: [us_ak, us_ar, us_ca, us_de, us_fl, us_hi, us_mi, us_mn, us_nd, us_nv, us_or, us_sd, us_tx, us_vt, us_wa, us_wi, us_wy]
+    regions: [us]
+    excluded_regions: [us_al, us_az, us_ca, us_co, us_ct, us_de, us_fl, us_ga, us_id, us_il, us_in, us_la, us_ma, us_md, us_mi, us_mn, us_mo, us_mt, us_nd, us_ne, us_nh, us_nj, us_nm, us_ny, us_oh, us_or, us_pa, us_pr, us_ri, us_tx, us_ut, us_va, us_vt, us_wa, us_wi, us_wv, us_wy]
+    mday: 12
     type: informal
+    year_ranges:
+      between:
+        start: 1934
+        end: 1970
+  - name: Columbus Day
+    regions: [us]
+    excluded_regions: [us_ak, us_al, us_ar, us_ca, us_co, us_dc, us_de, us_fl, us_gu, us_hi, us_ia, us_ks, us_ky, us_la, us_md, us_me, us_mi, us_mn, us_ms, us_mt, us_nc, us_nd, us_ne, us_nh, us_nm, us_nv, us_ok, us_or, us_sc, us_sd, us_tn, us_tx, us_va, us_vi, us_vt, us_wa, us_wi, us_wy]
+    week: 2
     wday: 1
+    year_ranges:
+      from: 1971
+  # Before 1971, formal, on October 12.
+  # - CO: Laws 1907 ch. 190, approved April 1, 1907: "The 12th day of October of
+  #   the present year of our Lord 1907, and the 12th day of October of each
+  #   year thereafter, is hereby declared a public holiday, to be known as
+  #   Columbus Day", with a proviso that keeps it from commercial paper and
+  #   judicial proceedings. No Sunday rule was found before 1971.
+  # - TX: Acts 1911 (H.B. 126) added "the twelfth day of October" to the legal
+  #   holidays in Art. 2939 (Art. 4591 from 1925), which has no Sunday rule.
+  #   https://lrl.texas.gov/LASDOCS/32R/HB126/HB126_32R.pdf
+  #   https://sll.texas.gov/assets/pdf/historical-statutes/1925/1925-2-revised-civil-statutes-of-the-state-of-texas.pdf
+  # - NJ: P.L. 1910 ch. 68, approved March 31, 1910: "the twelfth day of
+  #   October, known as Columbus Day", a holiday "as regards the transaction of
+  #   business in the public offices of this State, or counties of this State".
+  #   The 1910 text has no Sunday-to-Monday rule. Earlier New Jersey acts were
+  #   not read, so 1910 is the latest start.
+  # - PA: Act of April 29, 1909 (P.L. 274): "the twelfth day of October of the
+  #   present year of our Lord nineteen hundred and nine, and the twelfth day of
+  #   October of each year thereafter, is hereby declared a legal holiday".
+  # - NM: Laws 1912 ch. 10: "the twelfth day of October shall hereafter be a
+  #   legal holiday, and shall be known as Columbus Day".
+  # - VT: Acts 1910 No. 96, approved December 9, 1910 and in force on passage,
+  #   put "the twelfth day of October" among "the legal holidays" in P.S. § 2690
+  #   and named it "Columbus day" in § 2691. Its Sunday rule moves the day to
+  #   Monday only "for the purposes herein", the presenting and protesting of
+  #   commercial paper, so no Sunday rule is modelled.
+  #   https://babel.hathitrust.org/cgi/pt?id=uc1.a0001804921&seq=104
+  # - PR: Joint Resolution No. 31, approved August 18, 1913 and in force at
+  #   once: "the twelfth day of October of each year is hereby declared to be
+  #   and shall be kept as a legal holiday in Porto Rico under the name of
+  #   'Columbus Day'".
+  #   https://babel.hathitrust.org/cgi/pt?id=umn.31951d02279524c&seq=127
+  # - VA: not in Pollard's Code Biennial 1918 § 2844 nor the World Almanac's
+  #   1925, 1928 and 1930 lists; first seen in the 1939 edition (Code 1950 §
+  #   2-19). The 1931 to 1938 editions could not be read.
+  # - WY: not in the World Almanac's 1939 list; listed from the 1940 edition.
+  - name: Columbus Day
+    regions: [us_co]
+    mday: 12
+    year_ranges:
+      between:
+        start: 1907
+        end: 1970
+  - name: Columbus Day
+    regions: [us_pa]
+    mday: 12
+    year_ranges:
+      between:
+        start: 1909
+        end: 1970
+  - name: Columbus Day
+    regions: [us_nj]
+    mday: 12
+    year_ranges:
+      between:
+        start: 1910
+        end: 1970
+  - name: Columbus Day
+    regions: [us_tx]
+    mday: 12
+    year_ranges:
+      between:
+        start: 1911
+        end: 1970
+  - name: Columbus Day
+    regions: [us_vt]
+    mday: 12
+    year_ranges:
+      between:
+        start: 1911
+        end: 1970
+  - name: Columbus Day
+    regions: [us_nm]
+    mday: 12
+    year_ranges:
+      between:
+        start: 1912
+        end: 1970
+  - name: Columbus Day
+    regions: [us_pr]
+    mday: 12
+    year_ranges:
+      between:
+        start: 1913
+        end: 1970
+  - name: Columbus Day
+    regions: [us_va]
+    mday: 12
+    year_ranges:
+      between:
+        start: 1939
+        end: 1970
+  - name: Columbus Day
+    regions: [us_wy]
+    mday: 12
+    year_ranges:
+      between:
+        start: 1940
+        end: 1970
+  # - MD: Acts 1908 ch. 181, approved April 1, 1908. Acts 1910 ch. 27, approved
+  #   March 23, 1910, re-enacted it in Art. 13 § 10: whenever "the 12th day of
+  #   October, or the 25th day of December shall either of them occur on Sunday,
+  #   the Monday next following shall be deemed and treated as a public
+  #   holiday". October 12 was not a Sunday in 1908 or 1909.
+  - name: Columbus Day
+    regions: [us_md]
+    mday: 12
+    observed: to_monday_if_sunday(date)
+    year_ranges:
+      between:
+        start: 1908
+        end: 1970
+  # - WV: Acts 1911 ch. 40 (H.B. 65), passed February 17, 1911, approved
+  #   February 18, 1911 and in force ninety days from passage, made "the twelfth
+  #   day of October, commonly called 'Columbus Day'" one of the days "regarded,
+  #   treated and observed as legal holidays"; "when either of said days or
+  #   dates falls on Sunday, then it shall be lawful to observe the succeeding
+  #   Monday as such holiday".
+  #   https://babel.hathitrust.org/cgi/pt?id=uc1.b3699805&seq=141
+  - name: Columbus Day
+    regions: [us_wv]
+    mday: 12
+    observed: to_monday_if_sunday(date)
+    year_ranges:
+      between:
+        start: 1911
+        end: 1970
+  # - UT: Laws 1919 ch. 60 (H.B. 130), approved March 13, 1919 and in force May
+  #   12, 1919, added "the 12th day of October, known as Columbus day" to the
+  #   legal holidays in Compiled Laws 1917 § 2896: "when any of said days,
+  #   except the first mentioned, shall fall on Sunday, the following Monday
+  #   shall be the holiday".
+  #   https://babel.hathitrust.org/cgi/pt?id=uc1.b3693173&seq=169
+  - name: Columbus Day
+    regions: [us_ut]
+    mday: 12
+    observed: to_monday_if_sunday(date)
+    year_ranges:
+      between:
+        start: 1919
+        end: 1970
+  # - MO: Laws 1909 p. 549 (S.B. 410), approved May 11, 1909: "The 12th day of
+  #   October of the present year ... 1909, and the 12th day of October of each
+  #   year thereafter, is hereby declared a public holiday, to be known as
+  #   'Columbus day'" (R.S. Mo. 1919 § 5849), with the same proviso as
+  #   Colorado's. Byrne Real Estate Co. v. Welsh, 215 Mo. App. 652 (1924), reads
+  #   it with § 5848: when October 12 is a Sunday, the Monday is the holiday.
+  #   https://babel.hathitrust.org/cgi/pt?id=uc1.b3683559&seq=561
+  #   https://static.case.law/mo-app/215/html/0652-01.html
+  # - NY: L. 1909 ch. 112 added "the twelfth day of October, known as Columbus
+  #   day" to General Construction Law § 24, "and if either of such days is
+  #   Sunday, the next day thereafter" is the holiday.
+  #   https://babel.hathitrust.org/cgi/pt?id=coo.31924069154221&seq=192
+  # - CT: Public Acts 1909 ch. 74, approved June 2, 1909: "The twelfth day of
+  #   October in each year hereafter shall be a legal holiday, and shall be
+  #   known as Columbus Day. Whenever said day shall fall upon Sunday, the
+  #   Monday next following said day shall be a legal holiday." Public Acts 1911
+  #   ch. 92, approved June 13, 1911, moved it into General Statutes § 4364 with
+  #   the same Sunday rule.
+  #   https://babel.hathitrust.org/cgi/pt?id=osu.32437123180404&seq=81
+  #   https://babel.hathitrust.org/cgi/pt?id=uc1.b4374873&seq=100
+  - name: Columbus Day
+    regions: [us_ct, us_mo, us_ny]
+    mday: 12
+    observed: to_monday_if_sunday(date)
+    year_ranges:
+      between:
+        start: 1909
+        end: 1970
+  # - MA: Acts 1910 ch. 473, approved April 29, 1910. Acts 1911 ch. 136: "the
+  #   twelfth day of October ... or the day following when ... the twelfth day
+  #   of October ... occurs on Sunday; and the public offices shall be closed".
+  #   October 12 was not a Sunday in 1910. Acts 1968 ch. 24 still lists "October
+  #   twelfth"; Acts 1970 ch. 215, approved April 22, 1970 and in force January
+  #   1, 1971, put "the second Monday in October" in its place.
+  #   https://hdl.handle.net/2452/16944
+  #   https://hdl.handle.net/2452/18782
+  #   https://archive.org/details/actsresolvespass1910mass
+  # - RI: P.L. 1910 ch. 528 added "the twelfth day of October (as Columbus day)"
+  #   to Gen. Laws 1909 ch. 201 § 5, "or when either of the said days falls on
+  #   the first day of the week then the day following it".
+  - name: Columbus Day
+    regions: [us_ma, us_ri]
+    mday: 12
+    observed: to_monday_if_sunday(date)
+    year_ranges:
+      between:
+        start: 1910
+        end: 1970
+  # - CA: the holiday sections as amended February 19, 1909 (Stats. 1909 p. 23),
+  #   here Civil Code § 7: "the twelfth day of October to be known as "Discovery
+  #   Day,""; "If ... the twelfth day of October ... fall upon a Sunday, the
+  #   Monday following is a holiday." The amendment of Political Code § 10 of
+  #   March 27, 1911 (Stats. 1911 p. 521) calls it "Columbus day" and keeps the
+  #   Sunday rule.
+  - name: Discovery Day
+    regions: [us_ca]
+    mday: 12
+    observed: to_monday_if_sunday(date)
+    year_ranges:
+      between:
+        start: 1909
+        end: 1910
+  # - WA: Laws 1911 c 87, approved March 14, 1911. Laws 1911 c 9: "Whenever any
+  #   legal holiday, other than Sunday, shall fall upon any Sunday, the day next
+  #   following such date shall become and be held as a legal holiday." Laws
+  #   1927 c 51 kept the rule.
+  #   https://leg.wa.gov/CodeReviser/documents/sessionlaw/1911c87.pdf
+  - name: Columbus Day
+    regions: [us_ca, us_wa]
+    mday: 12
+    observed: to_monday_if_sunday(date)
+    year_ranges:
+      between:
+        start: 1911
+        end: 1970
+  # - MT: Laws 1909 ch. 22, approved February 17, 1909, "recognized, classed and
+  #   treated as other legal holidays under the laws of this State". Laws 1921
+  #   ch. 21, approved January 27, 1921: "If any of the holidays herein
+  #   enumerated (except Sunday) fall upon a Sunday, the Monday following is a
+  #   holiday."
+  #   https://archive.org/details/mt-session-laws-1909-11th-regular
+  - name: Columbus Day
+    regions: [us_mt]
+    mday: 12
+    year_ranges:
+      between:
+        start: 1909
+        end: 1920
+  - name: Columbus Day
+    regions: [us_mt]
+    mday: 12
+    observed: to_monday_if_sunday(date)
+    year_ranges:
+      between:
+        start: 1921
+        end: 1970
+  # - DE: Laws 1911 ch. 182, approved March 7, 1911, "making the Twelfth Day of
+  #   October in each year, known as 'Columbus Day,' a Legal holiday". Laws 1931
+  #   ch. 233, approved March 30, 1931: "if any of said legal holidays falls on
+  #   Sunday, the Monday following shall be a legal holiday ...".
+  - name: Columbus Day
+    regions: [us_de]
+    mday: 12
+    year_ranges:
+      between:
+        start: 1911
+        end: 1930
+  - name: Columbus Day
+    regions: [us_de]
+    mday: 12
+    observed: to_monday_if_sunday(date)
+    year_ranges:
+      between:
+        start: 1931
+        end: 1970
+  # - OR: L. 1911 c. 10 made October 12 "a public holiday". Lord's Oregon Laws §
+  #   6026: "Whenever any legal holiday other than a Sunday falls upon Sunday,
+  #   the Monday following shall be observed as such holiday". Laws 1953 c. 260
+  #   left it out of the legal holidays (ORS 187.010); see the informal entries.
+  - name: Columbus Day
+    regions: [us_or]
+    mday: 12
+    observed: to_monday_if_sunday(date)
+    year_ranges:
+      between:
+        start: 1911
+        end: 1952
+  # - ID: General Laws 1911 ch. 102, approved February 15, 1911, added "the
+  #   Twelfth Day of October, known as Columbus Day" to the holidays in Revised
+  #   Codes § 10, with no Sunday rule. Session Laws 1945 ch. 38, approved
+  #   February 20, 1945, left it out; see the informal entries.
+  #   https://archive.org/details/genlawstofidaho11secstate
+  #   https://legislature.idaho.gov/wp-content/uploads/sessionlaws/sessionlaws_1945.pdf
+  - name: Columbus Day
+    regions: [us_id]
+    mday: 12
+    year_ranges:
+      between:
+        start: 1911
+        end: 1944
+  # - AZ: Laws 1912 ch. 10, approved April 29, 1912 and in force ninety days
+  #   after the session closed, made "the twelfth of October to be known as
+  #   'Columbus Day'" a holiday in RS 1901 ¶ 2709: "When such ... twelfth day of
+  #   October ... shall fall on Sunday, the following Monday shall be a
+  #   holiday." Laws 1921 ch. 92 kept it.
+  #   https://babel.hathitrust.org/cgi/pt?id=uc1.b4374779&seq=55
+  #   https://babel.hathitrust.org/cgi/pt?id=uc1.b4374784&seq=217
+  - name: Columbus Day
+    regions: [us_az]
+    mday: 12
+    observed: to_monday_if_sunday(date)
+    year_ranges:
+      between:
+        start: 1912
+        end: 1970
+  # - NH: Laws 1913 ch. 22, approved March 12, 1913, added "the twelfth day of
+  #   October" to the legal holidays, "and when either of the six days last
+  #   mentioned occurs on Sunday the following day shall be observed as a
+  #   holiday".
+  - name: Columbus Day
+    regions: [us_nh]
+    mday: 12
+    observed: to_monday_if_sunday(date)
+    year_ranges:
+      between:
+        start: 1913
+        end: 1970
+  # - GA: Ga. L. 1935 p. 350 (Act 289), approved March 28, 1935, the first
+  #   Georgia law found: "An Act to declare the 12th of October of each year,
+  #   commonly known as Columbus Day, to be a public and legal holiday in this
+  #   State." Ga. L. 1945 p. 123 (Act 28), approved February 2, 1945: "whenever
+  #   any public or legal holiday enumerated in this section shall fall upon a
+  #   Sunday, the Monday next following shall be observed as a public and legal
+  #   holiday".
+  #   https://dlg.usg.edu/record/dlg_zlgl_165852564/fulltext.text
+  #   https://dlg.usg.edu/record/dlg_zlgl_187453301/fulltext.text
+  - name: Columbus Day
+    regions: [us_ga]
+    mday: 12
+    year_ranges:
+      between:
+        start: 1935
+        end: 1944
+  - name: Columbus Day
+    regions: [us_ga]
+    mday: 12
+    observed: to_monday_if_sunday(date)
+    year_ranges:
+      between:
+        start: 1945
+        end: 1970
+  # - OH: before 1971 R.C. 5.21 read "The twelfth day of October of each year
+  #   shall be known as 'Columbus day' and is a legal holiday. If said day falls
+  #   on Sunday, the following Monday shall be the legal Columbus day holiday."
+  #   (the text struck by Am. Sub. H.B. 5, approved July 23, 1969, which moved
+  #   it to the second Monday from January 1, 1971). It was in force by 1965
+  #   (Ohio Attorney General Op. 65-215, known only from a search summary); the
+  #   year it was enacted was not found. See the informal entries for the
+  #   earlier law.
+  #   https://babel.hathitrust.org/cgi/pt?id=uc1.b3838080&seq=442
+  - name: Columbus Day
+    regions: [us_oh]
+    mday: 12
+    observed: to_monday_if_sunday(date)
+    year_ranges:
+      between:
+        start: 1965
+        end: 1970
+  # Before 1971, formal, under another name.
+  # - IN: Acts 1911 ch. 100, approved March 2, 1911, made "the twelfth day of
+  #   October, commonly called Discovery Day" a legal holiday, "and when any of
+  #   said holidays (other than Sunday) comes on Sunday the Monday succeeding
+  #   shall be the legal holiday". Acts 1913 ch. 281, approved March 15, 1913,
+  #   kept both and made the list "legal holidays within the State of Indiana
+  #   for all purposes". Acts 1947 ch. 236 and 1955 ch. 6 still say "October
+  #   twelfth, commonly known as Discovery Day". Acts 1969 ch. 59, approved
+  #   March 3, 1969 and in force January 1, 1971, says "Columbus Day, the second
+  #   Monday in October".
+  #   https://babel.hathitrust.org/cgi/pt?id=uc1.a0001996719&seq=82
+  #   https://babel.hathitrust.org/cgi/pt?id=uc1.b3683021&seq=168
+  #   https://babel.hathitrust.org/cgi/pt?id=umn.31951d02217431t&seq=763
+  #   https://babel.hathitrust.org/cgi/pt?id=uc1.a0001996602&seq=10
+  #   https://babel.hathitrust.org/cgi/pt?id=uc1.a0001996644&seq=12
+  - name: Discovery Day
+    regions: [us_in]
+    mday: 12
+    observed: to_monday_if_sunday(date)
+    year_ranges:
+      between:
+        start: 1911
+        end: 1970
+  # - ND: Laws 1919 ch. 143, approved March 8, 1919, "the twelfth day of
+  #   October, which is Discovery Day". The Sunday rule (§ 1-0302 in 1957) does
+  #   not list it.
+  #   https://ndlegis.gov/api/assembly/sessionlaws/1919/pdf/holidays.pdf
+  - name: Discovery Day
+    regions: [us_nd]
+    mday: 12
+    year_ranges:
+      between:
+        start: 1919
+        end: 1970
+  # - MN: Laws 1945 ch. 337, approved April 17, 1945, added "Christopher
+  #   Columbus Day, October 12" to the holidays on which "no public business
+  #   shall be transacted". The Sunday proviso (Laws 1959 ch. 52) does not list
+  #   it. See the informal entries for the 1931 law.
+  #   https://www.revisor.mn.gov/laws/1945/0/Session+Law/Chapter/337/pdf/
+  #   https://www.revisor.mn.gov/laws/1959/0/Session+Law/Chapter/52/pdf/
+  - name: Christopher Columbus Day
+    regions: [us_mn]
+    mday: 12
+    year_ranges:
+      between:
+        start: 1945
+        end: 1970
+  # - AL: Act 91, approved March 4, 1911, "To declare the twelfth day of October
+  #   a legal holiday, to be known as 'Columbus Day'". The Code of 1923 (§ 9215)
+  #   leaves it out. A joint resolution approved July 30, 1931 (Acts 1931 No.
+  #   689, H.J.R. 255) named October 12 "Columbus Day and Fraternal Day", but
+  #   the Attorney General advised on September 30, 1932 that it did not make a
+  #   legal holiday. Acts 1933, Ex. Sess., No. 173, approved April 19, 1933:
+  #   "October 12th be and the same is hereby designated as a holiday to be
+  #   known as Columbus Day and Fraternal Day." The Code of 1940 (Title 39 §
+  #   184) adds "If any holiday falls on Sunday, the Monday following is the
+  #   holiday." Act 1103, approved September 12, 1969 and in force "immediately
+  #   upon its passage and approval", lists "Columbus day and Fraternal day--the
+  #   second Monday in October". Acts 1991 No. 91-250 keeps that item. "American
+  #   Indian Heritage Day" was added as its own item on the same Monday (in the
+  #   code by 2018), assumed here to be by Act 2000-114; Act 2002-390 also
+  #   amended the section, and neither act's text was read. HB165 (2025),
+  #   effective June 1, 2025, joined them in one item.
+  #   https://archive.org/details/alabama-acts-1969_1970_v3
+  #   https://alaleg.gov/files/pdf/SearchableInstruments/2025RS/HB165-enr.pdf
+  - name: Columbus Day
+    regions: [us_al]
+    mday: 12
+    year_ranges:
+      between:
+        start: 1911
+        end: 1922
+  - name: Columbus Day and Fraternal Day
+    regions: [us_al]
+    mday: 12
+    type: informal
+    year_ranges:
+      between:
+        start: 1931
+        end: 1932
+  - name: Columbus Day and Fraternal Day
+    regions: [us_al]
+    mday: 12
+    year_ranges:
+      between:
+        start: 1933
+        end: 1939
+  - name: Columbus Day and Fraternal Day
+    regions: [us_al]
+    mday: 12
+    observed: to_monday_if_sunday(date)
+    year_ranges:
+      between:
+        start: 1940
+        end: 1968
+  - name: Columbus Day and Fraternal Day
+    regions: [us_al]
+    week: 2
+    wday: 1
+    year_ranges:
+      between:
+        start: 1969
+        end: 2024
+  - name: American Indian Heritage Day
+    regions: [us_al]
+    week: 2
+    wday: 1
+    year_ranges:
+      between:
+        start: 2000
+        end: 2024
+  - name: Columbus Day, Fraternal Day, and American Indian Heritage Day
+    regions: [us_al]
+    week: 2
+    wday: 1
+    year_ranges:
+      from: 2025
+  # - MI: Public Acts 1909 No. 258, approved June 2, 1909: October 12 "is hereby
+  #   declared a public holiday to be known as 'Columbus day'", "recognized,
+  #   classed and treated as other legal holidays", with the proviso that the
+  #   act "shall not be construed to affect commercial paper, the making or
+  #   execution of agreements or instruments in writing, or interfere with
+  #   judicial proceedings". Before Columbus Day 1910, the Attorney General held
+  #   that "with the exception of the supreme court, State treasurer's
+  #   department, state banking commission, the state departments will be closed
+  #   on that day" (Detroit Times, October 10, 1910, p. 1; OCR errors
+  #   corrected). No later record of state offices on the day was found, so the
+  #   entry carries 1910's practice to 1970. Some items point the other way,
+  #   though none is about state offices: the same report says a Detroit judge
+  #   had held the law unconstitutional; in December 1910 the Attorney General
+  #   put the day under the rule for commercial paper and courts in Act 246 of
+  #   1909; in 1933 a county board member called it "a bank holiday, but not a
+  #   legal holiday" (Lake County Star, October 13, 1933); and in 1953 a Mount
+  #   Pleasant paper called it one of the "optional holidays" (Daily Times-News,
+  #   October 9, 1953). From 1971 state offices stay open (below).
+  #   https://babel.hathitrust.org/cgi/pt?id=uc1.a0001877844&seq=498
+  #   https://www.loc.gov/resource/sn83016689/1910-10-10/ed-2/?sp=1
+  #   https://babel.hathitrust.org/cgi/pt?id=mdp.39015062970614&seq=128
+  - name: Columbus Day
+    regions: [us_mi]
+    mday: 12
+    year_ranges:
+      between:
+        start: 1909
+        end: 1970
+  # Before 1971, informal, on October 12.
+  # - AR: Act 443 of 1911, approved June 2, 1911, and KS: Laws 1911 ch. 201,
+  #   approved March 7, 1911, use Michigan's words (above), proviso included.
+  #   https://babel.hathitrust.org/cgi/pt?id=njp.32101044495156&seq=488
+  #   https://babel.hathitrust.org/cgi/pt?id=njp.32101044481578&seq=382
+  # - KS: state offices stayed open on the first one: "All the state offices
+  #   except one were open yesterday and business went on as usual" (Topeka
+  #   State Journal, October 13, 1911, p. 14); "In Kansas it is not a holiday as
+  #   to courts or notes" (World Almanac, 1921-1930 editions).
+  #   https://www.loc.gov/resource/sn82016014/1911-10-13/ed-1/?sp=14
+  # - AR: no record of state offices on the day was found. The Secretary of
+  #   State's 1924-26 report lists the legal holidays and then, apart from them,
+  #   Columbus Day as "a public holiday (not affecting commercial paper, nor the
+  #   execution of written instruments, nor interfering with judicial
+  #   proceedings)", and the later law (Ark. Code § 1-5-106) makes it a memorial
+  #   day that is not a legal holiday. Arkansas Act 211 of 1943 was not read.
+  #   https://law.justia.com/codes/arkansas/title-1/chapter-5/section-1-5-106/
+  #   https://babel.hathitrust.org/cgi/pt?id=uc1.b2999919&seq=672
+  # - OK: Laws 1911 ch. 11 (S.B. 10), approved January 27, 1911: "The 12th day
+  #   of October of each year is hereby declared to be a special annual holiday;
+  #   provided, that nothing in this act shall render illegal the services of
+  #   process, or the transaction of other business on this day".
+  #   https://babel.hathitrust.org/cgi/pt?id=uc1.b3683979&seq=64
+  # - KY: Acts 1910 ch. 9, approved March 14, 1910: "the twelfth day of October
+  #   of the year 1910, and the twelfth day of October of each year thereafter
+  #   is hereby declared a legal holiday, to be known as 'Columbus Day'". KRS
+  #   2.110, where it is among the days on which public offices "may be closed",
+  #   is assumed to carry this act on; the link was not checked. No record of
+  #   state offices on the day was found; newspapers from 1910 and 1911 report
+  #   banks, schools and post offices closing.
+  #   https://apps.legislature.ky.gov/LAW/STATUTES/statute.aspx?id=46
+  #   https://babel.hathitrust.org/cgi/pt?id=uc1.b3683120&seq=56
+  # - ME: P.L. 1911 ch. 23, approved March 9, 1911, a school holiday ("Columbus
+  #   day, October twelve"); P.L. 1913 ch. 195 left it to the school committee's
+  #   vote.
+  #   https://lldc.mainelegislature.org/Open/Laws/1911/1911_PL_c023.pdf
+  #   https://lldc.mainelegislature.org/Open/Laws/1913/1913_PL_c195.pdf
+  # - NV: Statutes 1913 ch. 73, approved March 11, 1913, lists "the 12th day of
+  #   October, to be known as Columbus Day" among the days on which "No court
+  #   shall be opened, nor shall any judicial business be transacted"; ch. 50 of
+  #   1927 kept it. An earlier Nevada act naming the day was not found. From
+  #   1934 these states take the federal entry above.
+  #   https://babel.hathitrust.org/cgi/pt?id=uc1.b4375132&seq=109
+  #   https://babel.hathitrust.org/cgi/pt?id=uc1.b4375139&seq=105
+  - name: Columbus Day
+    regions: [us_ky]
+    mday: 12
+    type: informal
+    year_ranges:
+      between:
+        start: 1910
+        end: 1933
+  - name: Columbus Day
+    regions: [us_ar, us_ks, us_me, us_ok]
+    mday: 12
+    type: informal
+    year_ranges:
+      between:
+        start: 1911
+        end: 1933
+  - name: Columbus Day
+    regions: [us_nv]
+    mday: 12
+    type: informal
+    year_ranges:
+      between:
+        start: 1913
+        end: 1933
+  # - IL: Laws 1909 p. 287 (Senate Bill No. 9, approved May 10, 1909) added "the
+  #   twelfth day of October, commonly called Columbus day" to § 17 of the 1874
+  #   act on promissory notes, a list of holidays "for all purposes whatsoever,
+  #   as regards the presenting for payment or acceptance, the maturity and
+  #   protesting and giving notice of the dishonor of bills of exchange, bank
+  #   checks and promissory notes": "When any such holidays fall on Sunday, the
+  #   Monday next following shall be held and considered such holiday." An act
+  #   approved July 31, 1963 made October 12 a day of ceremonies.
+  #   https://babel.hathitrust.org/cgi/pt?id=mdp.39015081327945&seq=307
+  - name: Columbus Day
+    regions: [us_il]
+    mday: 12
+    observed: to_monday_if_sunday(date)
+    type: informal
+    year_ranges:
+      between:
+        start: 1909
+        end: 1970
+  # - NE: Laws 1911 ch. 69 (S.F. 201), approved April 7, 1911 and in force at
+  #   once, added "The twelfth day of October, known as 'Columbus Day'" to § 195
+  #   of the negotiable instruments chapter, whose days "shall for the purposes
+  #   of this act, be holidays; but if said days herein be the first day of the
+  #   week known as Sunday the next succeeding secular or business day shall be
+  #   a holiday". The act that first gave state employees the day was not found.
+  #   https://babel.hathitrust.org/cgi/pt?id=umn.31951d022945677&seq=388
+  - name: Columbus Day
+    regions: [us_ne]
+    mday: 12
+    observed: to_monday_if_sunday(date)
+    type: informal
+    year_ranges:
+      between:
+        start: 1911
+        end: 1970
+  # - OH: H.B. 23, approved March 25, 1910 (101 Ohio Laws 34), added "The
+  #   twelfth day of October, known as Columbus Discovery Day" to General Code §
+  #   8301, whose days are holidays "for the purpose of this division", the
+  #   negotiable instruments law. Its Sunday rule does not list October 12.
+  #   Norman v. State, 109 Ohio St. 213 (1924), holds it a holiday only for that
+  #   act.
+  #   https://babel.hathitrust.org/cgi/pt?id=uc1.b3838048&seq=40
+  - name: Columbus Discovery Day
+    regions: [us_oh]
+    mday: 12
+    type: informal
+    year_ranges:
+      between:
+        start: 1910
+        end: 1964
+  # - LA: the digest-index of the acts of 1870 to 1910 (p. 91) lists a 1910 act
+  #   under "COLUMBUS DAY: School Boards shall observe October 12th as, by fit
+  #   public exercises". The act's own text was not read, so the entry says
+  #   "Columbus Day" and has no Sunday rule.
+  #   https://babel.hathitrust.org/cgi/pt?id=hvd.hl3atk&seq=97
+  - name: Columbus Day
+    regions: [us_la]
+    mday: 12
+    type: informal
+    year_ranges:
+      between:
+        start: 1910
+        end: 1917
+  # - LA: Act No. 167 of 1918, approved July 10, 1918, added "October the
+  #   twelfth, to be known as Christopher Columbus Day" to the "days of public
+  #   rest and legal holidays" in R.S. 1114, whose rules cover commercial paper.
+  #   The 1918 act's Sunday rule applied only in cities and towns over ten
+  #   thousand people, so the entry has none.
+  #   https://babel.hathitrust.org/cgi/pt?id=uc1.b3683171&seq=323
+  - name: Christopher Columbus Day
+    regions: [us_la]
+    mday: 12
+    type: informal
+    year_ranges:
+      between:
+        start: 1918
+        end: 1970
+  # - MN: Laws 1931 ch. 175, approved April 14, 1931: "The twelfth day of
+  #   October is hereby designated as Columbus Day", kept in the schools.
+  #   https://www.revisor.mn.gov/laws/1931/0/Session+Law/Chapter/175/pdf/
+  - name: Columbus Day
+    regions: [us_mn]
+    mday: 12
+    type: informal
+    year_ranges:
+      between:
+        start: 1931
+        end: 1944
+  # - FL: ch. 16067, Acts 1933, § 1 put "October 12th, Columbus day and Farmers'
+  #   day" in place of "second Friday in October, Farmers' day" in the legal
+  #   holidays (Compiled General Laws 1927, Supp. 1934, § 6932), a list kept to
+  #   "the presenting for payment or acceptance and of the protesting and giving
+  #   notice of dishonor of negotiable instruments": "Whenever any legal holiday
+  #   shall fall upon a Sunday, the Monday next following shall be deemed a
+  #   public holiday for all and any of the purposes aforesaid." The 1927
+  #   compilation has no Columbus day. The 1933 act's own text was not read.
+  #   https://babel.hathitrust.org/cgi/pt?id=umn.31951d02220869h&seq=994
+  - name: Columbus Day and Farmers' Day
+    regions: [us_fl]
+    mday: 12
+    observed: to_monday_if_sunday(date)
+    type: informal
+    year_ranges:
+      between:
+        start: 1933
+        end: 1970
+  # - WI: Laws 1929 c 51, published May 2, 1929, created s. 40.75: "The twelfth
+  #   day of October is "Columbus Day", and when it does not fall upon a school
+  #   day, the school day nearest such date shall be Columbus Day", a day for
+  #   exercises in the schools. The observed rule takes the nearest weekday,
+  #   which assumes schools met Monday to Friday. No repeal of s. 40.75 was
+  #   found, and s. 118.02(12) still has schools observe "October 12,
+  #   Christopher Columbus' birthday". From 1933 the Landing Day entry below
+  #   takes the date, so that it has one name, and the school observance is not
+  #   modelled after 1932.
+  #   https://docs.legis.wisconsin.gov/statutes/statutes/118/02
+  - name: Columbus Day
+    regions: [us_wi]
+    mday: 12
+    observed: to_weekday_if_weekend(date)
+    type: informal
+    year_ranges:
+      between:
+        start: 1929
+        end: 1932
+  # - WI: Laws 1933 c 41, approved March 24, 1933: "the twelfth day of October
+  #   (which shall be known as 'Landing Day' in commemoration of the landing of
+  #   Columbus)"; "Whenever any of said days shall fall on Sunday the succeeding
+  #   Monday shall be the legal holiday." Laws 1971 c 226, published April 11,
+  #   1972, replaced it with the second Monday, so October 1971 was still
+  #   Landing Day.
+  #   https://docs.legis.wisconsin.gov/1971/related/acts/226
+  #   https://docs.legis.wisconsin.gov/1933/related/acts/41.pdf
+  - name: Landing Day
+    regions: [us_wi]
+    mday: 12
+    observed: to_monday_if_sunday(date)
+    type: informal
+    year_ranges:
+      between:
+        start: 1933
+        end: 1971
+  # - OR: ORS 187.025 (Laws 1953 c. 260 § 2): "The following days shall be days
+  #   of commemoration but not legal holidays and shall be suitably observed in
+  #   schools: (1) Admission of Oregon into the Union on February 14. (2)
+  #   Columbus Day on October 12." Laws 1969 c. 455 moved other days to Mondays
+  #   but not this one. The section's history note reads "[1953 c.260 §2; 1981
+  #   c.450 §1; repealed by 1985 c.518 §4]". What the 1981 amendment changed was
+  #   not read, nor the repeal's effective date; the entry ends in 1984 on the
+  #   assumption that the repeal was in force by October 1985.
+  #   https://www.oregonlegislature.gov/bills_laws/ors/ors187.html
+  - name: Columbus Day
+    regions: [us_or]
+    mday: 12
+    type: informal
+    year_ranges:
+      between:
+        start: 1953
+        end: 1984
+  # Years without a state law, after the federal resolution of 1934.
+  # - GA: the 1935 act is the first Georgia law found.
+  # - ID: the 1945 law left it out until 1971.
+  # - VA and WY: see the formal entries.
+  - name: Columbus Day
+    regions: [us_ga]
+    mday: 12
+    type: informal
+    year_ranges:
+      limited: [1934]
+  - name: Columbus Day
+    regions: [us_id]
+    mday: 12
+    type: informal
+    year_ranges:
+      between:
+        start: 1945
+        end: 1970
+  - name: Columbus Day
+    regions: [us_va]
+    mday: 12
+    type: informal
+    year_ranges:
+      between:
+        start: 1934
+        end: 1938
+  - name: Columbus Day
+    regions: [us_wy]
+    mday: 12
+    type: informal
+    year_ranges:
+      between:
+        start: 1934
+        end: 1939
+  # From 1971, formal, ended by repeal, rename or office opening.
+  # - CA: removed from state employee holidays by SBX3 8, approved February 20,
+  #   2009 and effective at once (an urgency statute); BoS paid every edition
+  #   1982-83 to 1996-97.
+  #   https://www.leginfo.ca.gov/pub/09-10/bill/sen/sb_0001-0050/sbx3_8_bill_20090220_chaptered.html
+  # - DE: 77 Del. Laws c. 84 § 56 (HB 290, the fiscal 2010 budget act), approved
+  #   July 1, 2009, deleted it and Presidents' Day from 1 Del. C. § 501 and gave
+  #   state employees two floating holidays in their place.
+  #   https://legis.delaware.gov/SessionLaws/Chapter?id=17150
+  - name: Columbus Day
+    regions: [us_ca, us_de]
+    week: 2
+    wday: 1
+    year_ranges:
+      between:
+        start: 1971
+        end: 2008
+  # - MD: Acts 1969 ch. 206 moved it from October 12 to the second Monday from
+  #   January 1, 1971; Acts 1974 ch. 711 moved it back to October 12 from July
+  #   1, 1974: whenever "THE 12TH DAY OF OCTOBER ... shall occur on Sunday, the
+  #   Monday next following shall be deemed and treated as a public holiday".
+  #   Acts 1989 ch. 373 (HB 88), effective July 1, 1989, made it "October 12 ...
+  #   unless the United States Congress designates another day", which is the
+  #   second Monday (now General Provisions § 1-111).
+  #   https://msa.maryland.gov/megafile/msa/speccol/sc2900/sc2908/000001/000692/html/am692--662.html
+  #   https://msa.maryland.gov/megafile/msa/speccol/sc2900/sc2908/000001/000713/html/am713--2437.html
+  #   https://msa.maryland.gov/megafile/msa/speccol/sc2900/sc2908/000001/000771/html/am771--2717.html
+  #   https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ggp&section=1-111&enactments=false
+  - name: Columbus Day
+    regions: [us_md]
+    week: 2
+    wday: 1
+    year_ranges:
+      between:
+        start: 1971
+        end: 1973
+  - name: Columbus Day
+    regions: [us_md]
+    mday: 12
+    observed: to_monday_if_sunday(date)
+    year_ranges:
+      between:
+        start: 1974
+        end: 1988
+  - name: Columbus Day
+    regions: [us_md]
+    week: 2
+    wday: 1
+    year_ranges:
+      from: 1989
+  # - WA: Laws 1969 c 11 (second Monday from 1971); removed by Laws 1975-76 2nd
+  #   ex.s. c 24.
+  #   https://leg.wa.gov/CodeReviser/documents/sessionlaw/1969c11.pdf
+  #   https://leg.wa.gov/CodeReviser/documents/sessionlaw/1975ex2c24.pdf
+  - name: Columbus Day
+    regions: [us_wa]
+    week: 2
+    wday: 1
+    year_ranges:
+      between:
+        start: 1971
+        end: 1975
+  # - NH: BoS paid 1982-83 and 1984-85; 1986-87 says "State offices remain open;
+  #   employees receive three floating holidays". Those editions give 1984 and
+  #   1986, so 1985 as the first open year is assumed.
+  - name: Columbus Day
+    regions: [us_nh]
+    week: 2
+    wday: 1
+    year_ranges:
+      between:
+        start: 1971
+        end: 1984
+  # - OK: BoS paid 1982-83 and 1984-85; Laws 1985 c. 50, effective January 1,
+  #   1986, rewrote the holiday list in 25 O.S. § 82.1 without it.
+  #   https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=73358
+  - name: Columbus Day
+    regions: [us_ok]
+    week: 2
+    wday: 1
+    year_ranges:
+      between:
+        start: 1971
+        end: 1985
+  # - TX: the statute kept it as a state holiday until SB 134 (Acts 1991 ch.
+  #   445, effective June 11, 1991), but the 1985-87 General Appropriations Act
+  #   (H.B. 20, Acts 1985 ch. 980), for the biennium from September 1, 1985,
+  #   says in Art. V § 95 that "state agencies shall not observe ... The second
+  #   Monday in October". BoS agrees: paid 1982-83 and 1984-85, not from
+  #   1986-87.
+  #   https://lrl.texas.gov/LASDOCS/69R/HB20/HB20_69R.pdf#page=2180
+  #   https://lrl.texas.gov/LASDOCS/72R/SB134/SB134_72R.pdf
+  - name: Columbus Day
+    regions: [us_tx]
+    week: 2
+    wday: 1
+    year_ranges:
+      between:
+        start: 1971
+        end: 1984
+  # - WY: Laws 1990 ch. 21 (Original Senate File No. 8), effective July 1, 1990,
+  #   repealed W.S. 8-4-101(a)(xvi), "removing Columbus Day as a state holiday".
+  #   Today's code shows it as (a)(vi): "Repealed by Laws 1990, ch. 21, § 2."
+  #   BoS 1990-91 (p. 353) still marks Columbus Day paid; the repeal, effective
+  #   July 1, 1990, decides.
+  #   https://wyomingdigitalcollections.ptfs.com/aw-server/rest/product/purl/WSL/i/bd66a110-9561-4a6b-9629-279d520d2f95
+  #   https://wyoleg.gov/statutes/compress/title08.pdf
+  - name: Columbus Day
+    regions: [us_wy]
+    week: 2
+    wday: 1
+    year_ranges:
+      between:
+        start: 1971
+        end: 1989
+  # - TN: BoS paid 1982-83 to 1990-91; 1988-89 and 1990-91 add "May observe on
+  #   day after Thanksgiving", 1992-93 has "At discretion of governor, Columbus
+  #   Day may be observed on the day after Thanksgiving", and from 1994-95 state
+  #   employees "have selected by ballot to observe Columbus Day on the day
+  #   after Thanksgiving". Today the day off is the Friday after Thanksgiving
+  #   (T.C.A. 4-4-105(a)(3)). The editions to 1996-97 and the 2026 state
+  #   calendar show this; other years are assumed.
+  #   https://law.justia.com/codes/tennessee/title-4/chapter-4/section-4-4-105/
+  #   https://www.tn.gov/about-tn/state-holidays.html
+  - name: Columbus Day
+    regions: [us_tn]
+    week: 2
+    wday: 1
+    year_ranges:
+      between:
+        start: 1971
+        end: 1990
+  # - VT: the state employee contracts say "Effective on and after July 1, 1995,
+  #   Columbus Day, the second Monday in October, shall be a regular workday for
+  #   State employees", with a floating holiday in its place (1 V.S.A. § 371(b)
+  #   leaves office closing to bargaining). BoS 1996-97: "State offices are
+  #   open."
+  #   https://humanresources.vermont.gov/sites/humanresources/files/documents/Labor_Relations_Policy_EEO/Labor_Relations/DHR-Non-Management_Contract_07_08.pdf
+  #   https://legislature.vermont.gov/statutes/section/01/007/00371
+  - name: Columbus Day
+    regions: [us_vt]
+    week: 2
+    wday: 1
+    year_ranges:
+      between:
+        start: 1971
+        end: 1994
+  # - GU: BoS paid 1982-83 to 1988-89. P.L. 26-157, December 15, 2002, repealed
+  #   and re-enacted the holiday list (1 GCA § 1000), which today has no
+  #   Columbus Day. The act's text was not read, so the 2002 end is assumed.
+  #   https://col.guamcourts.gov/sites/default/files/01gc010.pdf
+  - name: Columbus Day
+    regions: [us_gu]
+    week: 2
+    wday: 1
+    year_ranges:
+      between:
+        start: 1971
+        end: 2002
+  - name: Columbus Day
+    regions: [us_dc, us_nm]
+    week: 2
+    wday: 1
+    year_ranges:
+      between:
+        start: 1971
+        end: 2018
+  # - ME: P.L. 1973 ch. 328, "An Act Designating Columbus Day a Legal Holiday",
+  #   effective October 3, 1973, added "Columbus Day, the 2nd Monday in October"
+  #   to the holidays in T. 4 § 1051 and T. 20 § 801. Until then it was a school
+  #   holiday on October 12 (below).
+  #   https://lldc.mainelegislature.org/Open/Laws/1973/1973_PL_c328.pdf
+  - name: Columbus Day
+    regions: [us_me]
+    week: 2
+    wday: 1
+    year_ranges:
+      between:
+        start: 1973
+        end: 2018
+  - name: Columbus Day
+    regions: [us_co]
+    week: 2
+    wday: 1
+    year_ranges:
+      between:
+        start: 1971
+        end: 2019
+  # - NE: Laws 1969 c. 844 amended 25-2221 and is probably the move to the
+  #   second Monday, but it was not read, so the 1971 start is assumed.
+  #   https://nebraskalegislature.gov/laws/statutes.php?statute=25-2221
+  - name: Columbus Day
+    regions: [us_ne]
+    week: 2
+    wday: 1
+    year_ranges:
+      between:
+        start: 1971
+        end: 2020
+  - name: Columbus Day
+    regions: [us_mt]
+    week: 2
+    wday: 1
+    year_ranges:
+      between:
+        start: 1971
+        end: 2024
+  # - MN: Laws 1969 c 69 made "Christopher Columbus Day, the second Monday in
+  #   October" a holiday from 1971, and "No public business shall be transacted
+  #   on any holiday". Laws 1979 c 332 art 1 s 92, effective July 1, 1979, took
+  #   it out of executive-branch holidays (Minn. Stat. 645.44, subd. 5).
+  #   https://www.revisor.mn.gov/laws/1969/0/69/
+  #   https://www.revisor.mn.gov/laws/1979/0/332/
+  #   https://www.revisor.mn.gov/statutes/cite/645.44
+  - name: Christopher Columbus Day
+    regions: [us_mn]
+    week: 2
+    wday: 1
+    year_ranges:
+      between:
+        start: 1971
+        end: 1978
+  # - VA: the 1980 Annual Report of the Bureau of Financial Institutions,
+  #   quoting Title 2.1 ch. 3 of the Code, lists "the second Monday in October
+  #   (Columbus Day)"; its 1982 report lists "(Columbus Day and Yorktown Victory
+  #   Day)". Of the acts in the section's history (now § 2.2-3300), only 1982 c.
+  #   325 falls between the two; its text was not read, so 1981 keeps the old
+  #   name.
+  #   https://archive.org/details/micro_IA40706906_0259
+  #   https://archive.org/details/micro_IA40706913_0381
+  #   https://law.lis.virginia.gov/vacode/title2.2/chapter33/section2.2-3300/
+  - name: Columbus Day
+    regions: [us_va]
+    week: 2
+    wday: 1
+    year_ranges:
+      between:
+        start: 1971
+        end: 1981
+  # - NV: A.B. 285 (Statutes of Nevada 1989, ch. 327, p. 684; the Nevada Supreme
+  #   Court cites it as ch. 236, at 684) made October 12, 1992 (the 500th
+  #   anniversary) a legal holiday. BoS 1992-93: "Observed only in 1992."
+  - name: Columbus Day
+    regions: [us_nv]
+    week: 2
+    wday: 1
+    year_ranges:
+      limited: [1992]
+  # From 1971, formal, under another name.
+  # - AL: see the entries before 1971.
+  # - VA: see above. Code § 2.2-3300: "The second Monday in October - Columbus
+  #   Day and Yorktown Victory Day".
+  #   https://law.lis.virginia.gov/vacode/title2.2/chapter33/section2.2-3300/
+  - name: Columbus Day and Yorktown Victory Day
+    regions: [us_va]
+    week: 2
+    wday: 1
+    year_ranges:
+      from: 1982
+  # - VI: 1 V.I.C. § 171(a) lists "Second Monday in October (Columbus Day and
+  #   Puerto Rico Friendship Day)"; Martindale-Hubbell's 1990 digest of the code
+  #   prints the same pairing. The act that joined the names was not read; a
+  #   1964 law asked the governor to proclaim Columbus Day "Virgin
+  #   Islands-Puerto Rico Friendship Day" (as quoted by News of St. John), so
+  #   the pairing is assumed from 1971.
+  #   https://law.justia.com/codes/virgin-islands/2019/title-1/chapter-11/171/
+  #   https://archive.org/details/isbn_1561600199
+  #   https://newsofstjohn.com/56th-annual-virgin-islands-puerto-rico-friendship-day/
+  - name: Columbus Day and Puerto Rico Friendship Day
+    regions: [us_vi]
+    week: 2
+    wday: 1
+    year_ranges:
+      from: 1971
+  # - ND: dropped from N.D.C.C. 1-03-01 by SL 1973 ch. 46, approved March 26,
+  #   1973.
+  #   https://ndlegis.gov/api/assembly/sessionlaws/1973/pdf/gnlpr.pdf
+  #   https://ndlegis.gov/cencode/t01c03.pdf
+  - name: Discovery Day
+    regions: [us_nd]
+    week: 2
+    wday: 1
+    year_ranges:
+      between:
+        start: 1971
+        end: 1972
+  # - HI: Act 21, SLH 1971, approved April 26, 1971, renamed "the state holiday
+  #   on the second Monday in October, presently Columbus Day". BoS lists it as
+  #   paid (footnoted "Discoverer's Day") 1982-83 to 1988-89. Act 220, SLH 1988,
+  #   effective January 1, 1989, took it out of the state holidays in HRS § 8-1
+  #   and made HRS § 8-1.5 say it "is not and shall not be construed to be a
+  #   state holiday".
+  #   https://data.capitol.hawaii.gov/sessions/sessionlaws/Years/SLH1971/SLH1971_Act21.pdf
+  #   https://data.capitol.hawaii.gov/hrscurrent/Vol01_Ch0001-0042F/HRS0008/HRS_0008-0001_0005.htm
+  #   https://data.capitol.hawaii.gov/sessions/sessionlaws/Years/SLH1988/SLH1988_Act220.pdf
+  #   https://data.capitol.hawaii.gov/hrscurrent/Vol01_Ch0001-0042F/HRS0008/HRS_0008-0001.htm
+  - name: Discoverers' Day
+    regions: [us_hi]
+    week: 2
+    wday: 1
+    year_ranges:
+      between:
+        start: 1971
+        end: 1988
+  # - SD: created by SL 1971 ch. 4 (SB 1), approved Feb 26, 1971, as "the second
+  #   Monday in October, commonly known as Pioneers' Day". No earlier Columbus
+  #   Day law was found; the text of the law it replaced (SDC 65.0404 as amended
+  #   by SL 1957 ch. 498) was not read. SL 1972 ch. 5 and SL 1974 ch. 5 kept the
+  #   name. Renamed by SL 1990 ch. 7 (HB 1308), signed Feb 20, 1990. BoS lists
+  #   Pioneer Day as paid 1984-85 to 1990-91.
+  #   https://sdlegislature.gov/pdfviewer/viewer.html?documentid=285168#page=19
+  #   https://sdlegislature.gov/pdfviewer/viewer.html?documentid=285190#page=32
+  - name: Pioneers' Day
+    regions: [us_sd]
+    week: 2
+    wday: 1
+    year_ranges:
+      between:
+        start: 1971
+        end: 1989
+  - name: Native Americans' Day
+    regions: [us_sd]
+    week: 2
+    wday: 1
+    year_ranges:
+      from: 1990
+  # - DC: D.C. Act 23-128 (October 11, 2019), D.C. Law 23-45 (January 10 to
+  #   August 2020) and D.C. Act 23-404 (August 19, 2020, in force 90 days, so
+  #   through October 2020) carried the rename; the permanent D.C. Law 23-149 §
+  #   1092 took effect December 3, 2020.
+  #   https://code.dccouncil.gov/us/dc/council/laws/23-149
+  #   https://code.dccouncil.gov/us/dc/council/acts/23-404
+  # - NM: 2019 HB 100.
+  #   https://www.nmlegis.gov/Sessions/19%20Regular/final/HB0100.pdf
+  - name: Indigenous Peoples' Day
+    regions: [us_dc, us_nm]
+    week: 2
+    wday: 1
+    year_ranges:
+      from: 2019
+  # - ME: P.L. 2019 ch. 59, effective September 19, 2019, "An Act To Change the
+  #   Name of Columbus Day to Indigenous Peoples Day", has "Indigenous Peoples
+  #   Day, the 2nd Monday in October" (4 MRSA § 1051; 20-A MRSA § 4802), with no
+  #   apostrophe.
+  #   https://legislature.maine.gov/legis/bills/bills_129th/chapters/PUBLIC59.asp
+  - name: Indigenous Peoples Day
+    regions: [us_me]
+    week: 2
+    wday: 1
+    year_ranges:
+      from: 2019
+  # - VT: Art. 28 of the Non-Management agreement effective July 1, 2026 to June
+  #   30, 2028 lists "Indigenous People's Day, Second Monday in October" among
+  #   the holidays that "shall be observed by State offices"; the 2024-2026
+  #   agreement left it out. DHR's State Holiday Schedule for 2026-2028 lists
+  #   the day and has no unit columns.
+  #   https://www.vsea.org/wp-content/uploads/2026/08/2026-2028-Non-Management-Unit-Agreement.pdf
+  #   https://www.vsea.org/wp-content/uploads/2024/08/2024-2026-Non-Management-Unit-Contract-1.pdf
+  #   https://humanresources.vermont.gov/benefits-wellness/holiday-schedule
+  - name: Indigenous Peoples' Day
+    regions: [us_vt]
+    week: 2
+    wday: 1
+    year_ranges:
+      from: 2026
+  - name: Frances Xavier Cabrini Day
+    regions: [us_co]
+    week: 1
+    wday: 1
+    year_ranges:
+      from: 2020
+  - name: Indigenous Peoples' Day and Columbus Day
+    regions: [us_ne]
+    week: 2
+    wday: 1
+    year_ranges:
+      from: 2021
+  # - MT: SB 224 (Laws 2025 ch. 561) amended MCA 1-1-216(1)(h), effective
+  #   October 1, 2025 (the default date in MCA 1-2-201).
+  #   https://archive.legmt.gov/content/Sessions/69th/Contractor_index/CH0561.pdf
+  #   https://mca.legmt.gov/bills/mca/title_0010/chapter_0010/part_0020/section_0160/0010-0010-0020-0160.html
+  - name: Indigenous Peoples' Day and Columbus Day
+    regions: [us_mt]
+    week: 2
+    wday: 1
+    year_ranges:
+      from: 2025
+  # From 1971, informal.
+  # - MI and NC: in the holiday law from 1971; state offices open (NC: the
+  #   Office of State Human Resources holiday schedules leave it out).
+  #   https://oshr.nc.gov/state-employee-resources/benefits/leave/holidays
+  # - NC: SL 1969 ch. 521, ratified May 19, 1969, added it, on the second
+  #   Monday, from January 1, 1971 (G.S. 103-4).
+  #   https://law.justia.com/codes/north-carolina/chapter-103/section-103-4/
+  #   https://archive.org/details/sessionlawsresol1969nort
+  - name: Columbus Day
+    regions: [us_ks, us_ky, us_mi, us_nc]
+    week: 2
+    wday: 1
+    type: informal
+    year_ranges:
+      from: 1971
+  # - FL: Fla. Stat. § 683.01(1) names "Columbus Day and Farmers' Day", the
+  #   second Monday in October; state offices stay open. Its history note cites
+  #   ch. 69-24, which was not read; the entry assumes it moved the day to the
+  #   second Monday from January 1, 1971.
+  #   https://www.flsenate.gov/Laws/Statutes/2025/683.01
+  - name: Columbus Day and Farmers' Day
+    regions: [us_fl]
+    week: 2
+    wday: 1
+    type: informal
+    year_ranges:
+      from: 1971
+  # - LA: R.S. 1:55: "the second Monday in October, Christopher Columbus Day".
+  #   https://legis.la.gov/Legis/Law.aspx?d=74097
+  - name: Christopher Columbus Day
+    regions: [us_la]
+    week: 2
+    wday: 1
+    type: informal
+    year_ranges:
+      from: 1971
+  # - ME: P.L. 1911 ch. 23 made October 12 a school holiday, and P.L. 1913 ch.
+  #   195 left it to the school committees, until the 1973 act above.
+  #   https://lldc.mainelegislature.org/Open/Laws/1911/1911_PL_c023.pdf
+  #   https://lldc.mainelegislature.org/Open/Laws/1913/1913_PL_c195.pdf
+  - name: Columbus Day
+    regions: [us_me]
+    mday: 12
+    type: informal
+    year_ranges:
+      between:
+        start: 1971
+        end: 1972
+  # - AR: Ark. Code § 1-5-106 lists "Columbus Day -- October 12" among memorial
+  #   days that "shall not be legal holidays".
+  #   https://law.justia.com/codes/arkansas/title-1/chapter-5/section-1-5-106/
+  # - IA: Iowa Code § 1C.5 asks the governor to proclaim "the twelfth day of
+  #   October, known as Columbus Day".
+  #   https://www.legis.iowa.gov/docs/code/1C.5.pdf
+  - name: Columbus Day
+    regions: [us_ar, us_ia]
+    mday: 12
+    type: informal
+    year_ranges:
+      from: 1971
+  # - WI: Laws 1971 c 226 (published April 11, 1972) replaced "Landing Day"
+  #   (above) with "the 2nd Monday in October" in § 256.17 (now § 995.20), which
+  #   gives it no name; Columbus Day is its common name. State offices stay
+  #   open.
+  #   https://docs.legis.wisconsin.gov/1971/related/acts/226
+  #   https://docs.legis.wisconsin.gov/statutes/statutes/995/20
+  - name: Columbus Day
+    regions: [us_wi]
+    week: 2
+    wday: 1
+    type: informal
+    year_ranges:
+      from: 1972
+  - name: Columbus Day
+    regions: [us_wa]
+    mday: 12
+    type: informal
+    year_ranges:
+      from: 1979
+  # - MN: still a holiday in 645.44, but not for the executive branch from 1979,
+  #   and "public business may be conducted thereon".
+  #   https://www.revisor.mn.gov/statutes/cite/645.44
+  - name: Christopher Columbus Day
+    regions: [us_mn]
+    week: 2
+    wday: 1
+    type: informal
+    year_ranges:
+      between:
+        start: 1979
+        end: 2022
+  # - NV: since A.B. 285 (Statutes of Nevada 1989, ch. 327, p. 684) the governor
+  #   is asked to proclaim it each year (NRS 236.025). The same act amended the
+  #   legal-holiday list in NRS 236.015, whose source note cites 1989, 684, to
+  #   add October 12, 1992. The state's Political History of Nevada (2016) says
+  #   Columbus Day was on that list "only once: in 1992". BoS shows it unpaid in
+  #   every edition from 1982-83 except 1992. The years 1971 to 1988 assume the
+  #   court-holiday law of 1927 (above) carried on, so they keep its date,
+  #   October 12. The second Monday starts with the 1989 act.
+  #   https://law.justia.com/codes/nevada/chapter-236/statute-236-025/
+  #   https://law.justia.com/codes/nevada/chapter-236/statute-236-015/
+  #   https://epubs.nsla.nv.gov/statepubs/epubs/613636-2016.pdf
+  - name: Columbus Day
+    regions: [us_nv]
+    mday: 12
+    type: informal
+    year_ranges:
+      between:
+        start: 1971
+        end: 1988
+  - name: Columbus Day
+    regions: [us_nv]
+    week: 2
+    wday: 1
+    type: informal
+    year_ranges:
+      between:
+        start: 1989
+        end: 1991
+  - name: Columbus Day
+    regions: [us_nv]
+    week: 2
+    wday: 1
+    type: informal
+    year_ranges:
+      from: 1993
+  - name: Columbus Day
+    regions: [us_nh]
+    week: 2
+    wday: 1
+    type: informal
+    year_ranges:
+      from: 1985
+  # - TX: Gov't Code § 662.044(c): "Public offices of this state shall remain
+  #   open on Columbus Day."
+  #   https://tcss.legis.texas.gov/resources/GV/htm/GV.662.htm
+  - name: Columbus Day
+    regions: [us_tx]
+    week: 2
+    wday: 1
+    type: informal
+    year_ranges:
+      from: 1985
+  - name: Columbus Day
+    regions: [us_tn]
+    week: 2
+    wday: 1
+    type: informal
+    year_ranges:
+      from: 1991
+  - name: Columbus Day
+    regions: [us_ca]
+    week: 2
+    wday: 1
+    type: informal
+    year_ranges:
+      from: 2009
+  - name: Columbus Day
+    regions: [us_vt]
+    week: 2
+    wday: 1
+    type: informal
+    year_ranges:
+      between:
+        start: 1995
+        end: 2018
+  - name: Discoverers' Day
+    regions: [us_hi]
+    week: 2
+    wday: 1
+    type: informal
+    year_ranges:
+      from: 1989
+  # - HI: Act 152, SLH 2023 (HRS § 8-37), effective June 29, 2023, names the day
+  #   Indigenous Peoples' Day, "provided that this day is not and shall not be
+  #   construed to be a state holiday". Discoverers' Day (HRS § 8-1.5) stays.
+  #   https://data.capitol.hawaii.gov/hrscurrent/Vol01_Ch0001-0042F/HRS0008/HRS_0008-0001_0005.htm
+  #   https://data.capitol.hawaii.gov/sessions/sessionlaws/Years/SLH2023/SLH2023_Act152.pdf
+  #   https://data.capitol.hawaii.gov/hrscurrent/Vol01_Ch0001-0042F/HRS0008/HRS_0008-0037.htm
+  - name: Indigenous Peoples' Day
+    regions: [us_hi]
+    week: 2
+    wday: 1
+    type: informal
+    year_ranges:
+      from: 2023
+  # - MN: Laws 2023 c 62 s 115 renamed the day "Indigenous Peoples Day", with no
+  #   apostrophe, in 645.44, still not an executive-branch holiday.
+  #   https://www.revisor.mn.gov/laws/2023/0/62/
+  - name: Indigenous Peoples Day
+    regions: [us_mn]
+    week: 2
+    wday: 1
+    type: informal
+    year_ranges:
+      from: 2023
+  # - AK: SLA 2017 ch. 15 (HB 78) added AS 44.12.150, "Indigenous Peoples Day",
+  #   with no apostrophe, which "may be observed by suitable observances and
+  #   exercises by civic groups and the public".
+  #   https://www.akleg.gov/pdf/billfiles/SLAs/sl17pdfs/CH015.pdf
+  - name: Indigenous Peoples Day
+    regions: [us_ak]
+    week: 2
+    wday: 1
+    type: informal
+    year_ranges:
+      from: 2017
+  # - VT: Act 2019 No. 18, effective July 1, 2019, put it in 1 V.S.A. § 371(a).
+  #   Office closing is bargained (§ 371(b)): the Non-Management contracts for
+  #   2022-2024 and 2024-2026 leave it out of the days "observed by State
+  #   offices", and the State Holiday Schedule for 2024-2026 marks October 14,
+  #   2024 and October 13, 2025 "Not Observed" for the Non-Management and
+  #   Supervisory units and for Exempt, Managerial and Confidential staff.
+  #   https://legislature.vermont.gov/Documents/2020/Docs/ACTS/ACT018/ACT018%20As%20Enacted.pdf
+  #   https://legislature.vermont.gov/statutes/section/01/007/00371
+  #   https://www.vsea.org/wp-content/uploads/2022/08/Vermont-State-Employees-Association-Non-management-Bargaining-Unit-Agreement-8-11-22.pdf
+  #   https://www.vsea.org/wp-content/uploads/2024/08/2024-2026-Non-Management-Unit-Contract-1.pdf
+  #   https://web.archive.org/web/20250531015235/https://humanresources.vermont.gov/sites/humanresources/files/documents/Holiday%20Schedule%202024_2025_2026%20CBA.pdf
+  - name: Indigenous Peoples' Day
+    regions: [us_vt]
+    week: 2
+    wday: 1
+    type: informal
+    year_ranges:
+      between:
+        start: 2019
+        end: 2025
+  # - OR: 2021 c. 118 § 1 (HB 2526), ORS 187.296: "The second Monday in October
+  #   of each year is designated as Indigenous Peoples Day", with no apostrophe.
+  #   https://www.oregonlegislature.gov/bills_laws/ors/ors187.html
+  - name: Indigenous Peoples Day
+    regions: [us_or]
+    week: 2
+    wday: 1
+    type: informal
+    year_ranges:
+      from: 2021
+  # - OK: Laws 2019 c. 160 (SB 111), effective Sept 1, 2019, moved Oklahoma
+  #   Native American Day (25 O.S. § 90.12) from the third Monday in November.
+  #   https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=103821
+  #   https://www.oklegislature.gov/cf_pdf/2019-20%20ENR/SB/SB111%20ENR.PDF
+  - name: Oklahoma Native American Day
+    regions: [us_ok]
+    week: 2
+    wday: 1
+    type: informal
+    year_ranges:
+      from: 2019
   - name: Alaska Day # fixed
     regions: [us_ak]
     mday: 18
@@ -979,24 +2444,1810 @@ tests:
       name: "Yom Kippur"
 
   - given:
-      date: ['2017-10-9', '2018-10-8', '2019-10-14']
+      date: ['1971-10-11', '2017-10-9', '2027-10-11']
       regions: ["us"]
-    expect:
-      holiday: false
-  - given:
-      date: ['2017-10-9', '2018-10-8', '2019-10-14']
-      regions: ["us_al", "us_az", "us_co", "us_ct", "us_dc", "us_ga", "us_id", "us_il", "us_in", "us_ma", "us_md", "us_me", "us_mo", "us_mt", "us_ne", "us_nj", "us_nm", "us_ny", "us_oh", "us_pa", "us_ri", "us_ut", "us_va", "us_wv"]
     expect:
       name: "Columbus Day"
   - given:
-      date: ['2017-10-9', '2018-10-8', '2019-10-14']
-      regions: ["us_ak", "us_ar", "us_ca", "us_de", "us_fl", "us_hi", "us_mi", "us_mn", "us_nd", "us_nv", "us_or", "us_sd", "us_tx", "us_vt", "us_wa", "us_wi", "us_wy"]
+      date: ['1971-10-11', '2017-10-9', '2027-10-11']
+      regions: ["us_az"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1971-10-11', '2017-10-9', '2027-10-11']
+      regions: ["us_ct"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1971-10-11', '2017-10-9', '2027-10-11']
+      regions: ["us_ga"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1971-10-11', '2017-10-9', '2027-10-11']
+      regions: ["us_id"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1971-10-11', '2017-10-9', '2027-10-11']
+      regions: ["us_il"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1971-10-11', '2017-10-9', '2027-10-11']
+      regions: ["us_in"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1971-10-11', '2017-10-9', '2027-10-11']
+      regions: ["us_ma"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1971-10-11', '2017-10-9', '2027-10-11']
+      regions: ["us_mo"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1971-10-11', '2017-10-9', '2027-10-11']
+      regions: ["us_nj"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1971-10-11', '2017-10-9', '2027-10-11']
+      regions: ["us_ny"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1971-10-11', '2017-10-9', '2027-10-11']
+      regions: ["us_oh"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1971-10-11', '2017-10-9', '2027-10-11']
+      regions: ["us_pa"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1971-10-11', '2017-10-9', '2027-10-11']
+      regions: ["us_pr"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1971-10-11', '2017-10-9', '2027-10-11']
+      regions: ["us_ri"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1971-10-11', '2017-10-9', '2027-10-11']
+      regions: ["us_ut"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1971-10-11', '2017-10-9', '2027-10-11']
+      regions: ["us_wv"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1973-10-8', '1984-10-12', '1989-10-9', '2027-10-11']
+      regions: ["us_md"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1984-10-8']
+      regions: ["us_md"]
+      options: ["informal"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1975-10-13', '1980-10-13', '1986-10-13']
+      regions: ["us_md"]
+      options: ["observed"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1975-10-13', '1980-10-13', '1986-10-13']
+      regions: ["us_md"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1971-10-11', '1984-10-8']
+      regions: ["us_nh"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1985-10-14']
+      regions: ["us_ok"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1984-10-8']
+      regions: ["us_tx"]
+    expect:
+      name: "Columbus Day"
+  # Texas uses 2026 for a recent year: Yom Kippur 2027 falls on October 11 and
+  # comes first.
+  - given:
+      date: ['1985-10-14', '2026-10-12']
+      regions: ["us_tx"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1985-10-14', '1991-10-14', '2026-10-12']
+      regions: ["us_tx"]
       options: ["informal"]
     expect:
       name: "Columbus Day"
   - given:
-      date: ['2017-10-9', '2018-10-8', '2019-10-14']
-      regions: ["us_ak", "us_ar", "us_ca", "us_de", "us_fl", "us_hi", "us_mi", "us_mn", "us_nd", "us_nv", "us_or", "us_sd", "us_tx", "us_vt", "us_wa", "us_wi", "us_wy"]
+      date: ['1985-10-14', '1986-10-13', '2027-10-11']
+      regions: ["us_nh"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1985-10-14', '1986-10-13', '2027-10-11']
+      regions: ["us_nh"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1986-10-13', '2018-10-8']
+      regions: ["us_ok", "us_ia", "us_ms", "us_sc"]
+      options: ["informal"]
+    expect:
+      holiday: false
+  - given:
+      date: ['2019-10-14', '2027-10-11']
+      regions: ["us_ok"]
+      options: ["informal"]
+    expect:
+      name: "Oklahoma Native American Day"
+  - given:
+      date: ['1971-10-12', '2027-10-12']
+      regions: ["us_ar"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1971-10-12', '2027-10-12']
+      regions: ["us_ia"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['2002-10-14']
+      regions: ["us_gu"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['2003-10-13']
+      regions: ["us_gu"]
+      options: ["informal"]
+    expect:
+      holiday: false
+  - given:
+      date: ['2008-10-13']
+      regions: ["us_ca"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['2008-10-13']
+      regions: ["us_de"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['2009-10-12']
+      regions: ["us_ca"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['2009-10-12']
+      regions: ["us_de", "us_nd", "us_wy"]
+      options: ["informal"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1975-10-13']
+      regions: ["us_wa"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1979-10-12', '2027-10-12']
+      regions: ["us_wa"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1972-10-9']
+      regions: ["us_nd"]
+    expect:
+      name: "Discovery Day"
+  - given:
+      date: ['1971-10-11', '1988-10-10']
+      regions: ["us_hi"]
+    expect:
+      name: "Discoverers' Day"
+  - given:
+      date: ['1989-10-9', '2027-10-11']
+      regions: ["us_hi"]
+      options: ["informal"]
+    expect:
+      name: "Discoverers' Day"
+  - given:
+      date: ['1989-10-9']
+      regions: ["us_sd"]
+    expect:
+      name: "Pioneers' Day"
+  - given:
+      date: ['1990-10-8', '2027-10-11']
+      regions: ["us_sd"]
+    expect:
+      name: "Native Americans' Day"
+  - given:
+      date: ['1989-10-9']
+      regions: ["us_wy"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1990-10-8']
+      regions: ["us_tn"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1991-10-14', '2027-10-11']
+      regions: ["us_tn"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1994-10-10']
+      regions: ["us_vt"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1995-10-9']
+      regions: ["us_vt"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1995-10-9', '2018-10-8']
+      regions: ["us_vt"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['2019-10-14', '2027-10-11']
+      regions: ["us_ak"]
+      options: ["informal"]
+    expect:
+      name: "Indigenous Peoples Day"
+  - given:
+      date: ['2019-10-14', '2025-10-13']
+      regions: ["us_vt"]
+      options: ["informal"]
+    expect:
+      name: "Indigenous Peoples' Day"
+  - given:
+      date: ['2019-10-14', '2025-10-13']
+      regions: ["us_vt"]
+    expect:
+      holiday: false
+  - given:
+      date: ['2026-10-12', '2027-10-11']
+      regions: ["us_vt"]
+    expect:
+      name: "Indigenous Peoples' Day"
+  - given:
+      date: ['1992-10-12']
+      regions: ["us_nv"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1991-10-14', '1993-10-11']
+      regions: ["us_nv"]
+    expect:
+      holiday: false
+  - given:
+      date: ['2018-10-8']
+      regions: ["us_dc"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['2018-10-8']
+      regions: ["us_me"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['2018-10-8']
+      regions: ["us_nm"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['2019-10-14', '2027-10-11']
+      regions: ["us_dc"]
+    expect:
+      name: "Indigenous Peoples' Day"
+  - given:
+      date: ['2019-10-14', '2027-10-11']
+      regions: ["us_me"]
+    expect:
+      name: "Indigenous Peoples Day"
+  - given:
+      date: ['2019-10-14', '2027-10-11']
+      regions: ["us_nm"]
+    expect:
+      name: "Indigenous Peoples' Day"
+  - given:
+      date: ['2019-10-14']
+      regions: ["us_co"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['2020-10-5', '2027-10-4']
+      regions: ["us_co"]
+    expect:
+      name: "Frances Xavier Cabrini Day"
+  - given:
+      date: ['2020-10-12']
+      regions: ["us_ne"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['2021-10-11', '2027-10-11']
+      regions: ["us_ne"]
+    expect:
+      name: "Indigenous Peoples' Day and Columbus Day"
+  - given:
+      date: ['2024-10-14']
+      regions: ["us_mt"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['2025-10-13', '2027-10-11']
+      regions: ["us_mt"]
+    expect:
+      name: "Indigenous Peoples' Day and Columbus Day"
+  - given:
+      date: ['1971-10-11', '1978-10-9']
+      regions: ["us_mn"]
+    expect:
+      name: "Christopher Columbus Day"
+  - given:
+      date: ['1979-10-8']
+      regions: ["us_mn"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1979-10-8', '2022-10-10']
+      regions: ["us_mn"]
+      options: ["informal"]
+    expect:
+      name: "Christopher Columbus Day"
+  - given:
+      date: ['1976-10-11', '1978-10-9']
+      regions: ["us_wa"]
+      options: ["informal"]
+    expect:
+      holiday: false
+  - given:
+      date: ['2023-10-9']
+      regions: ["us_hi"]
+      options: ["informal"]
+    expect:
+      name: "Discoverers' Day"
+  - given:
+      date: ['2023-10-9', '2027-10-11']
+      regions: ["us_mn"]
+      options: ["informal"]
+    expect:
+      name: "Indigenous Peoples Day"
+  - given:
+      date: ['2021-10-11', '2027-10-11']
+      regions: ["us_or"]
+      options: ["informal"]
+    expect:
+      name: "Indigenous Peoples Day"
+  - given:
+      date: ['1971-10-12']
+      regions: ["us_wi"]
+      options: ["informal"]
+    expect:
+      name: "Landing Day"
+  - given:
+      date: ['1972-10-9', '2027-10-11']
+      regions: ["us_wi"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1971-10-11', '1972-10-9', '2027-10-11']
+      regions: ["us_ks"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1971-10-11', '1972-10-9', '2027-10-11']
+      regions: ["us_ky"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1972-10-9', '2027-10-11']
+      regions: ["us_mi"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1971-10-11', '1972-10-9', '2027-10-11']
+      regions: ["us_nc"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['2027-10-11']
+      regions: ["us_ak", "us_ar", "us_ca", "us_de", "us_fl", "us_hi", "us_ia", "us_ks", "us_ky", "us_la", "us_mi", "us_mn", "us_ms", "us_nc", "us_nd", "us_nv", "us_ok", "us_or", "us_sc", "us_tn", "us_wa", "us_wi", "us_wy"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1970-10-12']
+      regions: ["us_ky"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1970-10-12']
+      regions: ["us_nc"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1970-10-12']
+      regions: ["us_nv"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1970-10-12']
+      regions: ["us_ky", "us_nc", "us_nv"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1970-10-12']
+      regions: ["us_mo"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1970-10-12']
+      regions: ["us_ny"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1970-10-12']
+      regions: ["us_ri"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1970-10-12']
+      regions: ["us_wa"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1971-10-12']
+      regions: ["us_ks", "us_ky", "us_mo", "us_nc", "us_ny", "us_ri", "us_wa"]
+      options: ["informal"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1906-10-12']
+      regions: ["us", "us_co", "us_ny"]
+      options: ["informal"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1907-10-12']
+      regions: ["us_co"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1908-10-12']
+      regions: ["us_md"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1909-10-12']
+      regions: ["us_ca"]
+    expect:
+      name: "Discovery Day"
+  - given:
+      date: ['1911-10-12', '1970-10-12']
+      regions: ["us_ca"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1909-10-12']
+      regions: ["us_ct"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1909-10-12']
+      regions: ["us_mo"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1909-10-12']
+      regions: ["us_ny"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1909-10-12']
+      regions: ["us_pa"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1909-10-12']
+      regions: ["us_mt"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1909-10-12', '1933-10-12', '1934-10-12', '1970-10-12']
+      regions: ["us_mi"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1911-10-12', '1933-10-12']
+      regions: ["us_ar"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1911-10-12', '1933-10-12']
+      regions: ["us_ks"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1911-10-12', '1933-10-12']
+      regions: ["us_me"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1911-10-12', '1933-10-12']
+      regions: ["us_ok"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1911-10-12', '1933-10-12']
+      regions: ["us_ar", "us_ks", "us_me", "us_ok"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1913-10-13']
+      regions: ["us_az"]
+      options: ["observed"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1913-10-13']
+      regions: ["us_ca"]
+      options: ["observed"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1913-10-13']
+      regions: ["us_ct"]
+      options: ["observed"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1913-10-13']
+      regions: ["us_ma"]
+      options: ["observed"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1913-10-13']
+      regions: ["us_md"]
+      options: ["observed"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1913-10-13']
+      regions: ["us_mo"]
+      options: ["observed"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1913-10-13']
+      regions: ["us_nh"]
+      options: ["observed"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1913-10-13']
+      regions: ["us_ny"]
+      options: ["observed"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1913-10-13']
+      regions: ["us_ri"]
+      options: ["observed"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1913-10-13']
+      regions: ["us_wa"]
+      options: ["observed"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1913-10-13']
+      regions: ["us_wv"]
+      options: ["observed"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1913-10-13']
+      regions: ["us_co", "us_nj", "us_pa", "us_tx", "us_vt"]
+      options: ["observed"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1952-10-13']
+      regions: ["us_al"]
+      options: ["observed"]
+    expect:
+      name: "Columbus Day and Fraternal Day"
+  - given:
+      date: ['1952-10-13']
+      regions: ["us_ga"]
+      options: ["observed"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1952-10-13']
+      regions: ["us_de"]
+      options: ["observed"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1952-10-13']
+      regions: ["us_mt"]
+      options: ["observed"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1941-10-13']
+      regions: ["us_wi"]
+      options: ["informal", "observed"]
+    expect:
+      name: "Landing Day"
+  - given:
+      date: ['1941-10-13']
+      regions: ["us_il"]
+      options: ["informal", "observed"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1911-10-12', '1922-10-12']
+      regions: ["us_al"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1925-10-12']
+      regions: ["us_al"]
+      options: ["informal"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1931-10-12']
+      regions: ["us_al"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day and Fraternal Day"
+  - given:
+      date: ['1931-10-12']
+      regions: ["us_al"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1933-10-12', '1968-10-12', '1969-10-13', '1999-10-11']
+      regions: ["us_al"]
+    expect:
+      name: "Columbus Day and Fraternal Day"
+  - given:
+      date: ['2000-10-9', '2024-10-14']
+      regions: ["us_al"]
+    expect:
+      name: "Columbus Day and Fraternal Day"
+  - given:
+      date: ['2025-10-13', '2027-10-11']
+      regions: ["us_al"]
+    expect:
+      name: "Columbus Day, Fraternal Day, and American Indian Heritage Day"
+  - given:
+      date: ['1933-10-12']
+      regions: ["us", "us_ms", "us_sc"]
+      options: ["informal"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1934-10-12', '1970-10-12']
+      regions: ["us"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1934-10-12', '1970-10-12']
+      regions: ["us_ms"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1934-10-12', '1970-10-12']
+      regions: ["us_sc"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1934-10-12', '1970-10-12']
+      regions: ["us_hi"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1934-10-12', '1970-10-12']
+      regions: ["us_ar"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1934-10-12', '1970-10-12']
+      regions: ["us_ks"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1934-10-12', '1970-10-12']
+      regions: ["us_me"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1934-10-12', '1970-10-12']
+      regions: ["us", "us_ms", "us_sc", "us_hi", "us_ar", "us_ks", "us_me"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1934-10-12']
+      regions: ["us_ga"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1934-10-12']
+      regions: ["us_va"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1934-10-12']
+      regions: ["us_wy"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1934-10-12']
+      regions: ["us_ga", "us_va", "us_wy"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1935-10-12']
+      regions: ["us_ga"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1939-10-12']
+      regions: ["us_va"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1940-10-12']
+      regions: ["us_wy"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1944-10-12']
+      regions: ["us_id"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1950-10-12']
+      regions: ["us_id"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1950-10-12']
+      regions: ["us_id"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1911-10-12', '1970-10-12']
+      regions: ["us_in"]
+    expect:
+      name: "Discovery Day"
+  - given:
+      date: ['1920-10-12', '1970-10-12']
+      regions: ["us_nd"]
+    expect:
+      name: "Discovery Day"
+  - given:
+      date: ['1910-10-12', '1964-10-12']
+      regions: ["us_oh"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Discovery Day"
+  - given:
+      date: ['1964-10-12']
+      regions: ["us_oh"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1965-10-12']
+      regions: ["us_oh"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1969-10-13']
+      regions: ["us_oh"]
+      options: ["observed"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1918-10-12', '1970-10-12']
+      regions: ["us_la"]
+      options: ["informal"]
+    expect:
+      name: "Christopher Columbus Day"
+  - given:
+      date: ['1933-10-12', '1970-10-12']
+      regions: ["us_fl"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day and Farmers' Day"
+  - given:
+      date: ['1931-10-12', '1944-10-12']
+      regions: ["us_mn"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1945-10-12', '1970-10-12']
+      regions: ["us_mn"]
+    expect:
+      name: "Christopher Columbus Day"
+  - given:
+      date: ['1933-10-12']
+      regions: ["us_wi"]
+      options: ["informal"]
+    expect:
+      name: "Landing Day"
+  - given:
+      date: ['1952-10-13']
+      regions: ["us_or"]
+      options: ["observed"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1953-10-12']
+      regions: ["us_or"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1953-10-12', '1984-10-12']
+      regions: ["us_or"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1985-10-12']
+      regions: ["us_or"]
+      options: ["informal"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1972-10-9', '2027-10-11']
+      regions: ["us_fl"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day and Farmers' Day"
+  - given:
+      date: ['1972-10-9', '2027-10-11']
+      regions: ["us_la"]
+      options: ["informal"]
+    expect:
+      name: "Christopher Columbus Day"
+  - given:
+      date: ['1972-10-12']
+      regions: ["us_me"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1972-10-9']
+      regions: ["us_me"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1973-10-8']
+      regions: ["us_me"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1971-10-11', '1981-10-12']
+      regions: ["us_va"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1982-10-11', '2027-10-11']
+      regions: ["us_va"]
+    expect:
+      name: "Columbus Day and Yorktown Victory Day"
+  - given:
+      date: ['1971-10-11', '2027-10-11']
+      regions: ["us_vi"]
+    expect:
+      name: "Columbus Day and Puerto Rico Friendship Day"
+  - given:
+      date: ['1932-10-12']
+      regions: ["us_fl"]
+      options: ["informal"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1941-10-13']
+      regions: ["us_fl"]
+      options: ["informal", "observed"]
+    expect:
+      name: "Columbus Day and Farmers' Day"
+  - given:
+      date: ['1913-10-13']
+      regions: ["us_in"]
+      options: ["observed"]
+    expect:
+      name: "Discovery Day"
+  - given:
+      date: ['1909-10-12']
+      regions: ["us_il"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1909-10-12']
+      regions: ["us_il"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1910-10-12', '1933-10-12']
+      regions: ["us_ky"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1910-10-12']
+      regions: ["us_ky"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1910-10-12']
+      regions: ["us_ma"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1910-10-12']
+      regions: ["us_ri"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1910-10-12']
+      regions: ["us_nj"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1912-10-12']
+      regions: ["us_az"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1912-10-12']
+      regions: ["us_nm"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1912-10-12']
+      regions: ["us_vt"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1909-10-12']
+      regions: ["us_la"]
+      options: ["informal"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1910-10-12', '1917-10-12']
+      regions: ["us_la"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1913-10-12']
+      regions: ["us_la"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1913-10-13']
+      regions: ["us_la"]
+      options: ["informal", "observed"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1910-10-12']
+      regions: ["us_ne"]
+      options: ["informal"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1911-10-12', '1970-10-12']
+      regions: ["us_ne"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1911-10-12']
+      regions: ["us_ne"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1913-10-13']
+      regions: ["us_ne"]
+      options: ["informal", "observed"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1910-10-12']
+      regions: ["us_ok", "us_vt", "us_wv"]
+      options: ["informal"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1911-10-12', '1970-10-12']
+      regions: ["us_vt"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1911-10-12', '1970-10-12']
+      regions: ["us_wv"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1912-10-12']
+      regions: ["us_nv"]
+      options: ["informal"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1913-10-12', '1933-10-12']
+      regions: ["us_nv"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1913-10-12']
+      regions: ["us_nv"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1918-10-12']
+      regions: ["us_ut"]
+      options: ["informal"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1919-10-13', '1969-10-13']
+      regions: ["us_ut"]
+      options: ["observed"]
+    expect:
+      name: "Columbus Day"
+  # Both sides of each change, the type of each entry, and each Sunday rule.
+  - given:
+      date: ['1969-10-12']
+      regions: ["us"]
+      options: ["informal", "observed"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1934-10-12', '1970-10-12']
+      regions: ["us_ak"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['2016-10-10']
+      regions: ["us_ak"]
+      options: ["informal"]
+    expect:
+      holiday: false
+  - given:
+      date: ['2017-10-9']
+      regions: ["us_ak"]
+      options: ["informal"]
+    expect:
+      name: "Indigenous Peoples Day"
+  - given:
+      date: ['1933-10-12']
+      regions: ["us_ak", "us_dc", "us_ga", "us_gu", "us_hi", "us_ia", "us_nc", "us_sd", "us_tn", "us_va", "us_vi", "us_wy"]
+      options: ["informal"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1971-10-12']
+      regions: ["us_ak", "us_fl", "us_id", "us_il", "us_la", "us_ms", "us_ne", "us_sc"]
+      options: ["informal"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1913-10-12']
+      regions: ["us_al"]
+      options: ["observed"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1923-10-12']
+      regions: ["us_al"]
+      options: ["informal"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1932-10-12', '1968-10-14', '1969-10-12']
+      regions: ["us_al"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1932-10-12']
+      regions: ["us_al"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day and Fraternal Day"
+  - given:
+      date: ['1939-10-12', '1940-10-12']
+      regions: ["us_al"]
+    expect:
+      name: "Columbus Day and Fraternal Day"
+  - given:
+      date: ['1910-10-12']
+      regions: ["us_al", "us_ar", "us_de", "us_id", "us_in", "us_ks", "us_me", "us_or", "us_tx", "us_wa"]
+      options: ["informal"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1930-10-12']
+      regions: ["us_al", "us_mn"]
+      options: ["informal"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1913-10-12', '1975-10-12']
+      regions: ["us_ar"]
+      options: ["informal", "observed"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1971-10-12']
+      regions: ["us_ar", "us_az", "us_ca", "us_co", "us_ct", "us_de", "us_ga", "us_in", "us_ma", "us_md", "us_me", "us_mi", "us_mn", "us_mt", "us_nd", "us_nh", "us_nj", "us_nm", "us_oh", "us_pa", "us_pr", "us_tx", "us_ut", "us_va", "us_vt", "us_wv", "us_wy"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1970-10-12']
+      regions: ["us_az"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1911-10-12']
+      regions: ["us_az", "us_nm"]
+      options: ["informal"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1910-10-12']
+      regions: ["us_ca"]
+    expect:
+      name: "Discovery Day"
+  - given:
+      date: ['1971-10-11']
+      regions: ["us_ca"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1908-10-12']
+      regions: ["us_ca", "us_ct", "us_il", "us_mi", "us_mo", "us_mt", "us_ny", "us_pa"]
+      options: ["informal"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1970-10-12', '1971-10-11']
+      regions: ["us_co"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['2019-10-7', '2020-10-12']
+      regions: ["us_co"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1970-10-12']
+      regions: ["us_ct"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1934-10-12', '1970-10-12']
+      regions: ["us_dc"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1971-10-11']
+      regions: ["us_dc"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1971-10-11']
+      regions: ["us_de"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1971-10-11']
+      regions: ["us_nm"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1970-10-12']
+      regions: ["us_dc", "us_gu", "us_ne", "us_ok", "us_sd", "us_tn", "us_vi"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1911-10-12', '1930-10-12', '1931-10-12', '1970-10-12']
+      regions: ["us_de"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1930-10-12']
+      regions: ["us_de"]
+      options: ["observed"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1930-10-13']
+      regions: ["us_de"]
+      options: ["observed"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1971-10-11']
+      regions: ["us_fl"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day and Farmers' Day"
+  - given:
+      date: ['1933-10-12']
+      regions: ["us_fl", "us_wi"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1941-10-12']
+      regions: ["us_ga"]
+      options: ["observed"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1944-10-12', '1945-10-12', '1970-10-12']
+      regions: ["us_ga"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1934-10-12', '1970-10-12']
+      regions: ["us_gu"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1971-10-11']
+      regions: ["us_gu"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1989-10-9']
+      regions: ["us_hi"]
+    expect:
+      holiday: false
+  - given:
+      date: ['2022-10-10']
+      regions: ["us_hi"]
+      options: ["informal"]
+    expect:
+      name: "Discoverers' Day"
+  - given:
+      date: ['1934-10-12']
+      regions: ["us_ia"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1911-10-12']
+      regions: ["us_id"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1913-10-12']
+      regions: ["us_id"]
+      options: ["observed"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1945-10-12']
+      regions: ["us_id"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1945-10-12', '1970-10-12']
+      regions: ["us_id"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1969-10-12']
+      regions: ["us_id"]
+      options: ["informal", "observed"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1970-10-12']
+      regions: ["us_il"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1913-10-12']
+      regions: ["us_ky"]
+      options: ["informal", "observed"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1909-10-12']
+      regions: ["us_ky", "us_ma", "us_nj", "us_oh", "us_ri"]
+      options: ["informal"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1918-10-12']
+      regions: ["us_la"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1919-10-12']
+      regions: ["us_la"]
+      options: ["informal", "observed"]
+    expect:
+      name: "Christopher Columbus Day"
+  - given:
+      date: ['1971-10-11']
+      regions: ["us_la"]
+      options: ["informal"]
+    expect:
+      name: "Christopher Columbus Day"
+  - given:
+      date: ['1970-10-12']
+      regions: ["us_ma"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1907-10-12']
+      regions: ["us_md"]
+      options: ["informal"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1970-10-12', '1971-10-11', '1974-10-12', '1988-10-12']
+      regions: ["us_md"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1973-10-12', '1974-10-14', '1988-10-10', '1989-10-12']
+      regions: ["us_md"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1971-10-12']
+      regions: ["us_me"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1973-10-12']
+      regions: ["us_me"]
+      options: ["informal"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1969-10-12']
+      regions: ["us_mi"]
+      options: ["observed"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1971-10-11']
+      regions: ["us_mi"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1941-10-12']
+      regions: ["us_mn"]
+      options: ["informal", "observed"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1944-10-12']
+      regions: ["us_mn"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1969-10-12']
+      regions: ["us_mn"]
+      options: ["observed"]
+    expect:
+      name: "Christopher Columbus Day"
+  - given:
+      date: ['1919-10-12']
+      regions: ["us_mt"]
+      options: ["observed"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1920-10-12', '1921-10-12', '1970-10-12', '1971-10-11']
+      regions: ["us_mt"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1934-10-12']
+      regions: ["us_nc"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1918-10-12', '1973-10-8']
+      regions: ["us_nd"]
+      options: ["informal"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1919-10-12', '1971-10-11']
+      regions: ["us_nd"]
+    expect:
+      name: "Discovery Day"
+  - given:
+      date: ['1919-10-12']
+      regions: ["us_nd"]
+      options: ["observed"]
+    expect:
+      name: "Discovery Day"
+  - given:
+      date: ['1971-10-11']
+      regions: ["us_ne"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1970-10-12']
+      regions: ["us_nh"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1912-10-12']
+      regions: ["us_nh", "us_pr"]
+      options: ["informal"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1970-10-12']
+      regions: ["us_nj"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1913-10-12']
+      regions: ["us_nm"]
+      options: ["observed"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1970-10-12']
+      regions: ["us_nm"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1913-10-12']
+      regions: ["us_nv"]
+      options: ["informal", "observed"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1971-10-12', '1988-10-12']
+      regions: ["us_nv"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1989-10-9', '1991-10-14', '1993-10-11']
+      regions: ["us_nv"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1971-10-11', '1988-10-10', '1989-10-12']
+      regions: ["us_nv"]
+      options: ["informal"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1975-10-13']
+      regions: ["us_nv"]
+      options: ["informal", "observed"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1971-10-12', '1988-10-12']
+      regions: ["us_nv"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1941-10-12']
+      regions: ["us_al", "us_az", "us_ca", "us_ct", "us_de", "us_fl", "us_il", "us_in", "us_ma", "us_md", "us_mo", "us_mt", "us_ne", "us_nh", "us_ny", "us_ri", "us_ut", "us_wa", "us_wi", "us_wv"]
+      options: ["informal", "observed"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1947-10-12']
+      regions: ["us_ga"]
+      options: ["informal", "observed"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1969-10-12']
+      regions: ["us_oh"]
+      options: ["informal", "observed"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1913-10-12']
+      regions: ["us_oh"]
+      options: ["informal", "observed"]
+    expect:
+      name: "Columbus Discovery Day"
+  - given:
+      date: ['1970-10-12']
+      regions: ["us_oh"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1970-10-12']
+      regions: ["us_ok"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1971-10-11']
+      regions: ["us_ok"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1911-10-12']
+      regions: ["us_or"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1952-10-12']
+      regions: ["us_or"]
+      options: ["informal", "observed"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1980-10-12']
+      regions: ["us_or"]
+      options: ["informal", "observed"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['2020-10-12']
+      regions: ["us_or"]
+      options: ["informal"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1970-10-12']
+      regions: ["us_pa"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1913-10-12', '1970-10-12']
+      regions: ["us_pr"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1913-10-12']
+      regions: ["us_pr"]
+      options: ["observed"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1934-10-12', '1970-10-12']
+      regions: ["us_sd"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1971-10-11']
+      regions: ["us_sd"]
+    expect:
+      name: "Pioneers' Day"
+  - given:
+      date: ['1934-10-12', '1970-10-12']
+      regions: ["us_tn"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1971-10-11']
+      regions: ["us_tn"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1991-10-14']
+      regions: ["us_tn"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1911-10-12', '1970-10-12', '1971-10-11']
+      regions: ["us_tx"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1970-10-12']
+      regions: ["us_ut"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1938-10-12']
+      regions: ["us_va"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1938-10-12']
+      regions: ["us_va"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1969-10-12']
+      regions: ["us_va"]
+      options: ["observed"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1970-10-12']
+      regions: ["us_va"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1934-10-12', '1970-10-12']
+      regions: ["us_vi"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1971-10-11']
+      regions: ["us_vt"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1911-10-12', '1971-10-11']
+      regions: ["us_wa"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1978-10-12']
+      regions: ["us_wa"]
+      options: ["informal"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1979-10-12']
+      regions: ["us_wa"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1980-10-12']
+      regions: ["us_wa"]
+      options: ["informal", "observed"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1928-10-12', '1971-10-11', '1972-10-12']
+      regions: ["us_wi"]
+      options: ["informal"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1929-10-12', '1930-10-12', '1932-10-12']
+      regions: ["us_wi"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1929-10-11', '1930-10-13']
+      regions: ["us_wi"]
+      options: ["informal", "observed"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1929-10-12']
+      regions: ["us_wi"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1929-10-12']
+      regions: ["us_wi"]
+      options: ["informal", "observed"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1975-10-12']
+      regions: ["us_ia"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1975-10-13']
+      regions: ["us_ia"]
+      options: ["informal", "observed"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1939-10-12']
+      regions: ["us_wy"]
+    expect:
+      holiday: false
+  - given:
+      date: ['1939-10-12']
+      regions: ["us_wy"]
+      options: ["informal"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1941-10-12']
+      regions: ["us_wy"]
+      options: ["observed"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1970-10-12', '1971-10-11']
+      regions: ["us_wy"]
+    expect:
+      name: "Columbus Day"
+  - given:
+      date: ['1990-10-8']
+      regions: ["us_wy"]
+      options: ["informal"]
     expect:
       holiday: false
 
